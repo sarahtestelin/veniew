@@ -1,5 +1,5 @@
 {
- "at": 1796062492666,
+ "at": 1796173478704,
  "spotifyAt": 1795795322863,
  "artists": [
   {
@@ -1605,96 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "Placebo",
-   "date": "2026-11-30T18:30:00",
-   "noTime": false,
-   "venue": "OVO Hydro",
-   "city": "Glasgow",
-   "cc": "GB",
-   "lat": 55.86087,
-   "lng": -4.288154,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-glasgow-30-11-2026/event/36006471CC90637D"
-    }
-   ],
-   "key": "placebo|2026-11-30|glasgow",
-   "isNew": false
-  },
-  {
-   "artist": "Muse",
-   "date": "2026-11-30T19:30:00",
-   "noTime": false,
-   "venue": "Ziggo Dome",
-   "city": "Amsterdam",
-   "cc": "NL",
-   "lat": 52.31395,
-   "lng": 4.93837,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/muse-the-wow-signal-europa-tour-tickets/1900870058?language=en-us"
-    }
-   ],
-   "key": "muse|2026-11-30|amsterdam",
-   "isNew": false
-  },
-  {
-   "artist": "sace6",
-   "date": "2026-11-30T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Cologne",
-   "cc": "DE",
-   "lat": 50.9301,
-   "lng": 6.93855,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/sace6-tickets/1269565831?language=en-us"
-    }
-   ],
-   "key": "sace6|2026-11-30|cologne",
-   "isNew": false
-  },
-  {
-   "artist": "The Pretty Reckless",
-   "date": "2026-12-01T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Brixton",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.465355,
-   "lng": -0.115176,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/the-pretty-reckless-london-01-12-2026/event/3E00646CC64B4414"
-    }
-   ],
-   "key": "the pretty reckless|2026-12-01|london",
-   "isNew": false
-  },
-  {
-   "artist": "sace6",
-   "date": "2026-12-01T20:00:00",
-   "noTime": false,
-   "venue": "Mikropol",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.49948,
-   "lng": 13.35416,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/sace6-tickets/863667319?language=en-us"
-    }
-   ],
-   "key": "sace6|2026-12-01|berlin",
-   "isNew": false
-  },
-  {
    "artist": "Dayseeker",
    "date": "2026-12-02T19:00:00",
    "noTime": false,
@@ -2001,6 +1911,24 @@
    "isNew": false
   },
   {
+   "artist": "Muse",
+   "date": "2026-12-07T19:30:00",
+   "noTime": false,
+   "venue": "Hallenstadion",
+   "city": "Zürich",
+   "cc": "CH",
+   "lat": 47.41161,
+   "lng": 8.55166,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us"
+    }
+   ],
+   "key": "muse|2026-12-07|zurich",
+   "isNew": false
+  },
+  {
    "artist": "sace6",
    "date": "2026-12-07T20:00:00",
    "noTime": false,
@@ -2016,24 +1944,6 @@
     }
    ],
    "key": "sace6|2026-12-07|munich",
-   "isNew": false
-  },
-  {
-   "artist": "Muse",
-   "date": "2026-12-07T20:00:00",
-   "noTime": false,
-   "venue": "Hallenstadion",
-   "city": "Zürich",
-   "cc": "CH",
-   "lat": 47.41161,
-   "lng": 8.55166,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us"
-    }
-   ],
-   "key": "muse|2026-12-07|zurich",
    "isNew": false
   },
   {
@@ -2056,7 +1966,7 @@
   },
   {
    "artist": "Muse",
-   "date": "2026-12-08T20:00:00",
+   "date": "2026-12-08T19:30:00",
    "noTime": false,
    "venue": "Hallenstadion",
    "city": "Zürich",
@@ -6087,6 +5997,24 @@
    "isNew": false
   },
   {
+   "artist": "Ne-Yo",
+   "date": "2027-06-29T18:30:00",
+   "noTime": false,
+   "venue": "The O2 Belfast",
+   "city": "Belfast",
+   "cc": "GB",
+   "lat": 54.60391677,
+   "lng": -5.91356277,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.ie/share-a-suite-neyo-belfast-29-06-2027/event/3800657AEB974709"
+    }
+   ],
+   "key": "ne yo|2027-06-29|belfast",
+   "isNew": true
+  },
+  {
    "artist": "Bastille",
    "date": "2027-06-30T17:00:00",
    "noTime": false,
@@ -6103,6 +6031,24 @@
    ],
    "key": "bastille|2027-06-30|lancashire",
    "isNew": false
+  },
+  {
+   "artist": "Pitbull",
+   "date": "2027-07-01T22:00:00",
+   "noTime": false,
+   "venue": "Plaza de España",
+   "city": "Sevilla",
+   "cc": "ES",
+   "lat": 37.37681,
+   "lng": -5.98764,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.es/event/pitbull--artistas-invitados-tickets/1760013153?language=en-us"
+    }
+   ],
+   "key": "pitbull|2027-07-01|sevilla",
+   "isNew": true
   },
   {
    "artist": "Muse",
@@ -6682,7 +6628,7 @@
     }
    ],
    "key": "david guetta|2027-08-22|belfast",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Harry Styles",
