@@ -1,5 +1,5 @@
 {
- "at": 1796173478704,
+ "at": 1796278153093,
  "spotifyAt": 1795795322863,
  "artists": [
   {
@@ -1604,42 +1604,6 @@
   }
  ],
  "events": [
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-02T19:00:00",
-   "noTime": false,
-   "venue": "Manchester Academy",
-   "city": "Manchester",
-   "cc": "GB",
-   "lat": 53.464386,
-   "lng": -2.232225,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/dayseeker-manchester-02-12-2026/event/1F00646329228620"
-    }
-   ],
-   "key": "dayseeker|2026-12-02|manchester",
-   "isNew": false
-  },
-  {
-   "artist": "VOILÀ",
-   "date": "2026-12-02T19:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Cologne",
-   "cc": "DE",
-   "lat": 50.96579,
-   "lng": 7.01208,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/voila-presents-moonbloom-where-music-meets-magic-tickets/839505285?language=en-us"
-    }
-   ],
-   "key": "voila|2026-12-02|cologne",
-   "isNew": false
-  },
   {
    "artist": "The Pretty Reckless",
    "date": "2026-12-03T19:00:00",
@@ -6012,7 +5976,7 @@
     }
    ],
    "key": "ne yo|2027-06-29|belfast",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Bastille",
@@ -6048,7 +6012,7 @@
     }
    ],
    "key": "pitbull|2027-07-01|sevilla",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Muse",
