@@ -1,22 +1,22 @@
 {
- "at": 1796278153093,
- "spotifyAt": 1795795322863,
+ "at": 1796393842797,
+ "spotifyAt": 1796393746214,
  "artists": [
   {
    "name": "The Neighbourhood",
-   "score": 234
+   "score": 233
+  },
+  {
+   "name": "Artemas",
+   "score": 156
   },
   {
    "name": "Nessa Barrett",
    "score": 153
   },
   {
-   "name": "Artemas",
-   "score": 147
-  },
-  {
    "name": "Bring Me The Horizon",
-   "score": 89
+   "score": 88
   },
   {
    "name": "Henry Morris",
@@ -28,22 +28,18 @@
   },
   {
    "name": "Chase Atlantic",
-   "score": 66
+   "score": 67
   },
   {
    "name": "Lady Gaga",
    "score": 66
   },
   {
-   "name": "The Weeknd",
-   "score": 65
+   "name": "Catch Your Breath",
+   "score": 61
   },
   {
    "name": "Rihanna",
-   "score": 62
-  },
-  {
-   "name": "Catch Your Breath",
    "score": 61
   },
   {
@@ -51,43 +47,39 @@
    "score": 59
   },
   {
-   "name": "Presley Regier",
-   "score": 56
-  },
-  {
    "name": "PLVTINUM",
    "score": 56
   },
   {
-   "name": "Arctic Monkeys",
-   "score": 54
-  },
-  {
-   "name": "Ella Boh",
-   "score": 50
+   "name": "The Weeknd",
+   "score": 56
   },
   {
    "name": "Chris Grey",
-   "score": 49
+   "score": 53
+  },
+  {
+   "name": "Ella Boh",
+   "score": 52
   },
   {
    "name": "Pierce The Veil",
    "score": 49
   },
   {
-   "name": "Tame Impala",
-   "score": 46
+   "name": "Presley Regier",
+   "score": 48
   },
   {
-   "name": "London Grammar",
-   "score": 45
+   "name": "Tame Impala",
+   "score": 46
   },
   {
    "name": "Ari Abdul",
    "score": 44
   },
   {
-   "name": "Linkin Park",
+   "name": "Arctic Monkeys",
    "score": 43
   },
   {
@@ -103,23 +95,15 @@
    "score": 37
   },
   {
-   "name": "Kanye West",
-   "score": 37
-  },
-  {
-   "name": "Fall Out Boy",
-   "score": 37
-  },
-  {
    "name": "Dutch Melrose",
    "score": 37
   },
   {
-   "name": "Ariana Grande",
-   "score": 35
+   "name": "Kanye West",
+   "score": 37
   },
   {
-   "name": "Katy Perry",
+   "name": "London Grammar",
    "score": 35
   },
   {
@@ -127,7 +111,19 @@
    "score": 35
   },
   {
-   "name": "David Guetta",
+   "name": "Asal",
+   "score": 35
+  },
+  {
+   "name": "Katy Perry",
+   "score": 35
+  },
+  {
+   "name": "Ariana Grande",
+   "score": 34
+  },
+  {
+   "name": "Linkin Park",
    "score": 34
   },
   {
@@ -135,24 +131,16 @@
    "score": 33
   },
   {
-   "name": "Asal",
-   "score": 33
-  },
-  {
    "name": "Hozier",
    "score": 33
   },
   {
+   "name": "David Guetta",
+   "score": 32
+  },
+  {
    "name": "Jutes",
-   "score": 30
-  },
-  {
-   "name": "Motionless In White",
-   "score": 29
-  },
-  {
-   "name": "Twenty One Pilots",
-   "score": 29
+   "score": 32
   },
   {
    "name": "Mr.Kitty",
@@ -167,8 +155,12 @@
    "score": 27
   },
   {
-   "name": "Kae",
-   "score": 25
+   "name": "Fall Out Boy",
+   "score": 26
+  },
+  {
+   "name": "Lisp",
+   "score": 26
   },
   {
    "name": "Haiden Henderson",
@@ -176,6 +168,10 @@
   },
   {
    "name": "ThxSoMch",
+   "score": 24
+  },
+  {
+   "name": "Three Days Grace",
    "score": 23
   },
   {
@@ -195,23 +191,15 @@
    "score": 23
   },
   {
-   "name": "Three Days Grace",
-   "score": 23
-  },
-  {
-   "name": "GIMS",
-   "score": 23
-  },
-  {
    "name": "Golden Cats",
    "score": 23
   },
   {
-   "name": "Justin Timberlake",
+   "name": "GIMS",
    "score": 22
   },
   {
-   "name": "Beach Weather",
+   "name": "Justin Timberlake",
    "score": 22
   },
   {
@@ -227,12 +215,24 @@
    "score": 21
   },
   {
+   "name": "Beach Weather",
+   "score": 21
+  },
+  {
    "name": "Nekfeu",
+   "score": 20
+  },
+  {
+   "name": "Motionless In White",
    "score": 20
   },
   {
    "name": "Billie Eilish",
    "score": 20
+  },
+  {
+   "name": "Twenty One Pilots",
+   "score": 19
   },
   {
    "name": "Fauve",
@@ -252,7 +252,7 @@
   },
   {
    "name": "Spiritbox",
-   "score": 16
+   "score": 18
   },
   {
    "name": "Olly Alexander (Years & Years)",
@@ -279,16 +279,12 @@
    "score": 15
   },
   {
-   "name": "The Killers",
-   "score": 15
-  },
-  {
-   "name": "Lisp",
+   "name": "Kae",
    "score": 15
   },
   {
    "name": "Bad Omens",
-   "score": 14
+   "score": 15
   },
   {
    "name": "MARINA",
@@ -300,6 +296,10 @@
   },
   {
    "name": "Night Tapes",
+   "score": 13
+  },
+  {
+   "name": "The Killers",
    "score": 13
   },
   {
@@ -327,6 +327,10 @@
    "score": 13
   },
   {
+   "name": "Colorblind",
+   "score": 12
+  },
+  {
    "name": "VANÈS",
    "score": 12
   },
@@ -349,14 +353,6 @@
   {
    "name": "Tayc",
    "score": 12
-  },
-  {
-   "name": "Konomi Suzuki",
-   "score": 11
-  },
-  {
-   "name": "Colorblind",
-   "score": 11
   },
   {
    "name": "noise dept.",
@@ -623,10 +619,6 @@
    "score": 7
   },
   {
-   "name": "RAYE",
-   "score": 7
-  },
-  {
    "name": "Flyleaf",
    "score": 6
   },
@@ -757,6 +749,10 @@
   {
    "name": "K/DA",
    "score": 6
+  },
+  {
+   "name": "The Black Ghosts",
+   "score": 5
   },
   {
    "name": "Nirvana",
@@ -1275,6 +1271,10 @@
    "score": 4
   },
   {
+   "name": "RAYE",
+   "score": 4
+  },
+  {
    "name": "Cobra Starship",
    "score": 3
   },
@@ -1324,6 +1324,10 @@
   },
   {
    "name": "De La Soul",
+   "score": 3
+  },
+  {
+   "name": "Konomi Suzuki",
    "score": 3
   },
   {
@@ -1539,10 +1543,6 @@
    "score": 3
   },
   {
-   "name": "The Black Ghosts",
-   "score": 3
-  },
-  {
    "name": "B.o.B",
    "score": 3
   },
@@ -1604,42 +1604,6 @@
   }
  ],
  "events": [
-  {
-   "artist": "The Pretty Reckless",
-   "date": "2026-12-03T19:00:00",
-   "noTime": false,
-   "venue": "Barrowland Ballroom",
-   "city": "Glasgow",
-   "cc": "GB",
-   "lat": 55.855063,
-   "lng": -4.236938,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/the-pretty-reckless-glasgow-03-12-2026/event/3600646BC7C98565"
-    }
-   ],
-   "key": "the pretty reckless|2026-12-03|glasgow",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-03T19:00:00",
-   "noTime": false,
-   "venue": "The Prospect Building",
-   "city": "Bristol",
-   "cc": "GB",
-   "lat": 51.44896002,
-   "lng": -2.57363452,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/dayseeker-bristol-03-12-2026/event/3500645BD02E66E2"
-    }
-   ],
-   "key": "dayseeker|2026-12-03|bristol",
-   "isNew": false
-  },
   {
    "artist": "Placebo",
    "date": "2026-12-04T18:30:00",
@@ -3488,7 +3452,7 @@
    "links": [
     {
      "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/351310848?language=en-us"
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-%7C-premium-packages-tickets/1702062476?language=en-us"
     }
    ],
    "key": "chase atlantic|2027-04-16|cologne",
@@ -5403,6 +5367,24 @@
    "isNew": false
   },
   {
+   "artist": "Jennifer Lopez",
+   "date": "2027-06-11T20:00:00",
+   "noTime": false,
+   "venue": "AFAS Dome",
+   "city": "Merksem (Antwerpen)",
+   "cc": "BE",
+   "lat": 51.23024,
+   "lng": 4.44176,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.be/event/jennifer-lopez-space-angel-summer-tour-2027-tickets/1256859949"
+    }
+   ],
+   "key": "jennifer lopez|2027-06-11|merksem antwerpen",
+   "isNew": true
+  },
+  {
    "artist": "Fall Out Boy",
    "date": "2027-06-12T18:30:00",
    "noTime": false,
@@ -5547,24 +5529,6 @@
    "isNew": false
   },
   {
-   "artist": "RAYE",
-   "date": "2027-06-18T12:00:00",
-   "noTime": false,
-   "venue": "Megaland",
-   "city": "Landgraaf",
-   "cc": "NL",
-   "lat": 50.88219,
-   "lng": 6.02,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/pinkpop-2027-%7C-friday-tickets/1090844034?language=en-us"
-    }
-   ],
-   "key": "raye|2027-06-18|landgraaf",
-   "isNew": false
-  },
-  {
    "artist": "Dexter and The Moonrocks",
    "date": "2027-06-18T12:00:00",
    "noTime": false,
@@ -5580,6 +5544,24 @@
     }
    ],
    "key": "dexter and the moonrocks|2027-06-18|chelmsford",
+   "isNew": false
+  },
+  {
+   "artist": "RAYE",
+   "date": "2027-06-18T12:00:00",
+   "noTime": false,
+   "venue": "Megaland",
+   "city": "Landgraaf",
+   "cc": "NL",
+   "lat": 50.88219,
+   "lng": 6.02,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.nl/event/pinkpop-2027-%7C-friday-tickets/1090844034?language=en-us"
+    }
+   ],
+   "key": "raye|2027-06-18|landgraaf",
    "isNew": false
   },
   {
@@ -5943,6 +5925,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-06-29T17:00:00",
+   "noTime": false,
+   "venue": "Scottish Gas Murrayfield",
+   "city": "Edinburgh",
+   "cc": "GB",
+   "lat": 55.94078064,
+   "lng": -3.24194169,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-edinburgh-29-06-2027/event/360065818F3C2E1F"
+    }
+   ],
+   "key": "bruno mars|2027-06-29|edinburgh",
+   "isNew": true
+  },
+  {
    "artist": "sombr",
    "date": "2027-06-29T18:30:00",
    "noTime": false,
@@ -6127,6 +6127,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-07-03T17:00:00",
+   "noTime": false,
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.484601,
+   "lng": -2.202709,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-03-07-2027/event/3E006581CD096D14"
+    }
+   ],
+   "key": "bruno mars|2027-07-03|manchester",
+   "isNew": true
+  },
+  {
    "artist": "Harry Styles",
    "date": "2027-07-03T19:00:00",
    "noTime": false,
@@ -6197,6 +6215,24 @@
    ],
    "key": "muse|2027-07-04|werchter",
    "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-07-04T17:00:00",
+   "noTime": false,
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.484601,
+   "lng": -2.202709,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-04-07-2027/event/3E006582AE59456B"
+    }
+   ],
+   "key": "bruno mars|2027-07-04|manchester",
+   "isNew": true
   },
   {
    "artist": "The Neighbourhood",
@@ -6307,6 +6343,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-07-11T19:00:00",
+   "noTime": false,
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "cc": "DE",
+   "lat": 48.21853,
+   "lng": 11.62503,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/90738260?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-07-11|munich",
+   "isNew": true
+  },
+  {
    "artist": "alt-J",
    "date": "2027-07-14T18:30:00",
    "noTime": false,
@@ -6361,6 +6415,24 @@
    "isNew": false
   },
   {
+   "artist": "Ellie Goulding",
+   "date": "2027-07-17T11:00:00",
+   "noTime": false,
+   "venue": "Olympiastadion Berlin",
+   "city": "Berlin",
+   "cc": "DE",
+   "lat": 52.51452,
+   "lng": 13.24326,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.universe.com/events/lollapalooza-berlin-2027-presented-by-essence-tickets-R2HCJF?ref=ticketmaster"
+    }
+   ],
+   "key": "ellie goulding|2027-07-17|berlin",
+   "isNew": true
+  },
+  {
    "artist": "sombr",
    "date": "2027-07-17T11:00:00",
    "noTime": false,
@@ -6377,6 +6449,24 @@
    ],
    "key": "sombr|2027-07-17|berlin",
    "isNew": false
+  },
+  {
+   "artist": "5 Seconds of Summer",
+   "date": "2027-07-17T11:00:00",
+   "noTime": false,
+   "venue": "Olympiastadion Berlin",
+   "city": "Berlin",
+   "cc": "DE",
+   "lat": 52.51452,
+   "lng": 13.24326,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.universe.com/events/lollapalooza-berlin-2027-presented-by-essence-tickets-R2HCJF?ref=ticketmaster"
+    }
+   ],
+   "key": "5 seconds of summer|2027-07-17|berlin",
+   "isNew": true
   },
   {
    "artist": "alt-J",
@@ -6541,6 +6631,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-08-04T20:00:00",
+   "noTime": false,
+   "venue": "Stadion Letzigrund",
+   "city": "Zürich",
+   "cc": "CH",
+   "lat": 47.38265,
+   "lng": 8.50377,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/610841911?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-08-04|zurich",
+   "isNew": true
+  },
+  {
    "artist": "Two Door Cinema Club",
    "date": "2027-08-06T18:00:00",
    "noTime": false,
@@ -6575,6 +6683,24 @@
    ],
    "key": "two door cinema club|2027-08-07|halifax",
    "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-08-08T20:30:00",
+   "noTime": false,
+   "venue": "Estadi Olímpic Lluis Companys",
+   "city": "Barcelona",
+   "cc": "ES",
+   "lat": 41.36476,
+   "lng": 2.15565,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1308343311?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-08-08|barcelona",
+   "isNew": true
   },
   {
    "artist": "David Guetta",
