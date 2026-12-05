@@ -1,5 +1,5 @@
 {
- "at": 1796393842797,
+ "at": 1796483364510,
  "spotifyAt": 1796393746214,
  "artists": [
   {
@@ -1606,42 +1606,6 @@
  "events": [
   {
    "artist": "Placebo",
-   "date": "2026-12-04T18:30:00",
-   "noTime": false,
-   "venue": "Co-op Live",
-   "city": "Manchester",
-   "cc": "GB",
-   "lat": 53.48661136,
-   "lng": -2.1995797,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-manchester-04-12-2026/event/37006471C84B8286"
-    }
-   ],
-   "key": "placebo|2026-12-04|manchester",
-   "isNew": false
-  },
-  {
-   "artist": "Julia Wolf",
-   "date": "2026-12-04T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.46438,
-   "lng": 13.43338,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/julia-wolf-deep-end-world-tour-2026-tickets/774068176?language=en-us"
-    }
-   ],
-   "key": "julia wolf|2026-12-04|berlin",
-   "isNew": false
-  },
-  {
-   "artist": "Placebo",
    "date": "2026-12-05T18:00:00",
    "noTime": false,
    "venue": "OVO Arena Wembley",
@@ -3205,6 +3169,24 @@
    ],
    "key": "olivia rodrigo|2027-03-24|amsterdam",
    "isNew": false
+  },
+  {
+   "artist": "Ren",
+   "date": "2027-03-27T18:30:00",
+   "noTime": false,
+   "venue": "OVO Arena Wembley",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.557918,
+   "lng": -0.283527,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/ren-london-27-03-2027/event/37006584A83C5A99"
+    }
+   ],
+   "key": "ren|2027-03-27|london",
+   "isNew": true
   },
   {
    "artist": "Olivia Rodrigo",
@@ -5382,7 +5364,7 @@
     }
    ],
    "key": "jennifer lopez|2027-06-11|merksem antwerpen",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Fall Out Boy",
@@ -5940,7 +5922,7 @@
     }
    ],
    "key": "bruno mars|2027-06-29|edinburgh",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "sombr",
@@ -6142,7 +6124,7 @@
     }
    ],
    "key": "bruno mars|2027-07-03|manchester",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Harry Styles",
@@ -6232,7 +6214,7 @@
     }
    ],
    "key": "bruno mars|2027-07-04|manchester",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "The Neighbourhood",
@@ -6358,7 +6340,7 @@
     }
    ],
    "key": "bruno mars|2027-07-11|munich",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "alt-J",
@@ -6430,7 +6412,7 @@
     }
    ],
    "key": "ellie goulding|2027-07-17|berlin",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "sombr",
@@ -6466,7 +6448,7 @@
     }
    ],
    "key": "5 seconds of summer|2027-07-17|berlin",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "alt-J",
@@ -6646,7 +6628,7 @@
     }
    ],
    "key": "bruno mars|2027-08-04|zurich",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Two Door Cinema Club",
@@ -6700,7 +6682,7 @@
     }
    ],
    "key": "bruno mars|2027-08-08|barcelona",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "David Guetta",
