@@ -1,5 +1,5 @@
 {
- "at": 1796483364510,
+ "at": 1796569852515,
  "spotifyAt": 1796393746214,
  "artists": [
   {
@@ -1605,78 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "Placebo",
-   "date": "2026-12-05T18:00:00",
-   "noTime": false,
-   "venue": "OVO Arena Wembley",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.557918,
-   "lng": -0.283527,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-london-05-12-2026/event/3700646D943B1C3A"
-    }
-   ],
-   "key": "placebo|2026-12-05|london",
-   "isNew": false
-  },
-  {
-   "artist": "Artemas",
-   "date": "2026-12-05T19:00:00",
-   "noTime": false,
-   "venue": "Melkweg",
-   "city": "Amsterdam",
-   "cc": "NL",
-   "lat": 52.36483,
-   "lng": 4.88127,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/artemas-tickets/952071864?language=en-us"
-    }
-   ],
-   "key": "artemas|2026-12-05|amsterdam",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-05T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Glasgow",
-   "city": "Glasgow",
-   "cc": "GB",
-   "lat": 55.8504496,
-   "lng": -4.2587809,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/dayseeker-glasgow-05-12-2026/event/3E00645ADE344DEE"
-    }
-   ],
-   "key": "dayseeker|2026-12-05|glasgow",
-   "isNew": false
-  },
-  {
-   "artist": "David Guetta",
-   "date": "2026-12-06T18:00:00",
-   "noTime": false,
-   "venue": "Stade de France",
-   "city": "Saint-Denis",
-   "cc": "FR",
-   "lat": 48.9362,
-   "lng": 2.3574,
-   "links": [
-    {
-     "src": "JamBase",
-     "url": "https://www.jambase.com/show/david-guetta-stade-de-france-20261206?utm_source=google&utm_medium=gac&source=ea"
-    }
-   ],
-   "key": "david guetta|2026-12-06|saint denis",
-   "isNew": false
-  },
-  {
    "artist": "Dayseeker",
    "date": "2026-12-06T19:00:00",
    "noTime": false,
@@ -2847,24 +2775,6 @@
    "isNew": false
   },
   {
-   "artist": "d4vd",
-   "date": "2027-02-27T00:00:00",
-   "noTime": true,
-   "venue": "",
-   "city": "",
-   "cc": "FR",
-   "lat": null,
-   "lng": null,
-   "links": [
-    {
-     "src": "Ticketmaster.fr",
-     "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=d4vd"
-    }
-   ],
-   "key": "d4vd|2027-02-27|",
-   "isNew": false
-  },
-  {
    "artist": "Bullet For My Valentine",
    "date": "2027-02-27T18:00:00",
    "noTime": false,
@@ -3186,7 +3096,7 @@
     }
    ],
    "key": "ren|2027-03-27|london",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olivia Rodrigo",
@@ -3751,18 +3661,22 @@
    "date": "2027-05-03T00:00:00",
    "noTime": true,
    "venue": "",
-   "city": "Paris",
+   "city": "",
    "cc": "FR",
-   "lat": 48.8566,
-   "lng": 2.3522,
+   "lat": null,
+   "lng": null,
    "links": [
     {
      "src": "Ticketmaster.fr",
-     "url": "https://www.ticketmaster.fr/fr/manifestation/chase-atlantic-don-t-look-down-tour-billet/idmanif/679821"
+     "url": "https://www.ticketmaster.fr/fr/artiste/chase-atlantic/idartiste/19730"
+    },
+    {
+     "src": "Live Nation",
+     "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
     }
    ],
-   "key": "chase atlantic|2027-05-03|paris",
-   "isNew": false
+   "key": "chase atlantic|2027-05-03|",
+   "isNew": true
   },
   {
    "artist": "Ravyn Lenae",
@@ -3781,6 +3695,24 @@
    ],
    "key": "ravyn lenae|2027-05-03|glasgow",
    "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-03T20:00:00",
+   "noTime": false,
+   "venue": "Accor Arena",
+   "city": "Paris",
+   "cc": "FR",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "links": [
+    {
+     "src": "JamBase",
+     "url": "https://www.jambase.com/show/chase-atlantic-accor-arena-20270503?utm_source=google&utm_medium=gac&source=ea"
+    }
+   ],
+   "key": "isabel larosa|2027-05-03|paris",
+   "isNew": true
   },
   {
    "artist": "Ravyn Lenae",
@@ -5475,24 +5407,6 @@
    "isNew": false
   },
   {
-   "artist": "Motionless In White",
-   "date": "2027-06-17T17:00:00",
-   "noTime": false,
-   "venue": "Hellfest Festival",
-   "city": "Clisson",
-   "cc": "FR",
-   "lat": null,
-   "lng": null,
-   "links": [
-    {
-     "src": "Bandsintown",
-     "url": "https://www.bandsintown.com/e/109204830?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
-    }
-   ],
-   "key": "motionless in white|2027-06-17|clisson",
-   "isNew": false
-  },
-  {
    "artist": "sombr",
    "date": "2027-06-17T18:00:00",
    "noTime": false,
@@ -6069,28 +5983,6 @@
    "isNew": false
   },
   {
-   "artist": "David Guetta",
-   "date": "2027-07-03T02:00:00",
-   "noTime": false,
-   "venue": "Citadelle d'Arras",
-   "city": "Arras",
-   "cc": "FR",
-   "lat": 50.291,
-   "lng": 2.7775,
-   "links": [
-    {
-     "src": "JamBase",
-     "url": "https://www.jambase.com/festival/main-square-festival-2027?utm_source=google&utm_medium=gac&source=ea"
-    },
-    {
-     "src": "Bandsintown",
-     "url": "https://www.bandsintown.com/e/108781426?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
-    }
-   ],
-   "key": "david guetta|2027-07-03|arras",
-   "isNew": false
-  },
-  {
    "artist": "Billie Eilish",
    "date": "2027-07-03T13:00:00",
    "noTime": false,
@@ -6214,24 +6106,6 @@
     }
    ],
    "key": "bruno mars|2027-07-04|manchester",
-   "isNew": false
-  },
-  {
-   "artist": "The Neighbourhood",
-   "date": "2027-07-05T00:00:00",
-   "noTime": true,
-   "venue": "",
-   "city": "",
-   "cc": "FR",
-   "lat": null,
-   "lng": null,
-   "links": [
-    {
-     "src": "Ticketmaster.fr",
-     "url": "https://www.ticketmaster.fr/fr/artiste/the-neighbourhood/idartiste/27612"
-    }
-   ],
-   "key": "the neighbourhood|2027-07-05|",
    "isNew": false
   },
   {
@@ -6885,24 +6759,8 @@
  ],
  "serp": {
   "v": 3,
-  "at": 1795964415806,
+  "at": 1796569852499,
   "events": [
-   {
-    "artist": "The Neighbourhood",
-    "date": "2027-07-05T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/the-neighbourhood/idartiste/27612"
-     }
-    ]
-   },
    {
     "artist": "Nessa Barrett",
     "date": "2027-03-09T19:00:00",
@@ -6936,22 +6794,6 @@
     ]
    },
    {
-    "artist": "Bring Me The Horizon",
-    "date": "2018-11-21T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/bring-me-the-horizon/idartiste/274"
-     }
-    ]
-   },
-   {
     "artist": "Lana Del Rey",
     "date": "2020-02-23T00:00:00",
     "noTime": true,
@@ -6972,14 +6814,66 @@
     "date": "2027-05-03T00:00:00",
     "noTime": true,
     "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/chase-atlantic/idartiste/19730"
+     },
+     {
+      "src": "Live Nation",
+      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
+     }
+    ]
+   },
+   {
+    "artist": "Chase Atlantic",
+    "date": "2027-05-03T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Live Nation",
+      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
+     }
+    ]
+   },
+   {
+    "artist": "Lady Gaga",
+    "date": "2025-11-13T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Fnac Spectacles",
+      "url": "https://www.fnacspectacles.com/magazine/concerts/lady-gaga-concerts-2025?srsltid=AY6E961fSMm_E4QZX0vjvPGY1CFMnCSxb63T3C2hhLZTzNK4rRYU4vj0"
+     }
+    ]
+   },
+   {
+    "artist": "Isabel LaRosa",
+    "date": "2027-05-03T20:00:00",
+    "noTime": false,
+    "venue": "Accor Arena",
     "city": "Paris",
     "cc": "FR",
     "lat": 48.8566,
     "lng": 2.3522,
     "links": [
      {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/manifestation/chase-atlantic-don-t-look-down-tour-billet/idmanif/679821"
+      "src": "JamBase",
+      "url": "https://www.jambase.com/show/chase-atlantic-accor-arena-20270503?utm_source=google&utm_medium=gac&source=ea"
      }
     ]
    },
@@ -6995,7 +6889,7 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E963HbbS8qrPwMUusVmP3kDfYR1uXYjgg7yvb7W5sR8LCcmUqLy6o"
+      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E962N9zwkCV7alSRVbGAufBfpBVm2SzQq8gEPQYserIee8k1O0hgn"
      }
     ]
    },
@@ -7011,7 +6905,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/artist/arctic-monkeys/?srsltid=AY6E960NJHezIjy7MdMWxTucqREp62sXzIbmKqNWSylMQ1-wX9WUyHa6"
+      "url": "https://www.fnacspectacles.com/en/artist/arctic-monkeys/?srsltid=AY6E963DyaL_azfqyRoxRD-cDXd1e49o1sEewYU2hP79xqgRKAp6jORY"
+     }
+    ]
+   },
+   {
+    "artist": "Justin Bieber",
+    "date": "2023-03-06T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/justin-bieber/idartiste/272"
      }
     ]
    },
@@ -7032,42 +6942,6 @@
     ]
    },
    {
-    "artist": "Linkin Park",
-    "date": "2025-07-11T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/linkin-park-concert-2025?srsltid=AY6E963JOlGvqqPSZNU0IbdEbrK_mBrhmTMLjFp-_Z48vWruWSdsUFxD"
-     },
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/linkin-park/idartiste/1291"
-     }
-    ]
-   },
-   {
-    "artist": "Linkin Park",
-    "date": "2025-07-11T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/linkin-park/idartiste/1291"
-     }
-    ]
-   },
-   {
     "artist": "Katy Perry",
     "date": "2025-11-05T00:00:00",
     "noTime": true,
@@ -7084,8 +6958,24 @@
     ]
    },
    {
-    "artist": "d4vd",
-    "date": "2027-02-27T00:00:00",
+    "artist": "Linkin Park",
+    "date": "2025-07-11T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Fnac Spectacles",
+      "url": "https://www.fnacspectacles.com/magazine/concerts/linkin-park-concert-2025?srsltid=AY6E962gI-eYgjG6sJcJ0YQ3RFrpgAEaPMTYpN54puy1XmTLSnuGyO6r"
+     }
+    ]
+   },
+   {
+    "artist": "Hamza",
+    "date": "2018-10-11T00:00:00",
     "noTime": true,
     "venue": "",
     "city": "",
@@ -7095,23 +6985,7 @@
     "links": [
      {
       "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=d4vd"
-     }
-    ]
-   },
-   {
-    "artist": "David Guetta",
-    "date": "2026-12-06T18:00:00",
-    "noTime": false,
-    "venue": "Stade de France",
-    "city": "Saint-Denis",
-    "cc": "FR",
-    "lat": 48.9362,
-    "lng": 2.3574,
-    "links": [
-     {
-      "src": "JamBase",
-      "url": "https://www.jambase.com/show/david-guetta-stade-de-france-20261206?utm_source=google&utm_medium=gac&source=ea"
+      "url": "https://www.ticketmaster.fr/fr/artiste/hamza/idartiste/13596"
      }
     ]
    },
@@ -7149,6 +7023,22 @@
    },
    {
     "artist": "David Guetta",
+    "date": "2027-04-16T12:00:00",
+    "noTime": false,
+    "venue": "Raymond James Stadium",
+    "city": "Tampa",
+    "cc": "FL",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Bandsintown",
+      "url": "https://www.bandsintown.com/e/109237265?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
+     }
+    ]
+   },
+   {
+    "artist": "David Guetta",
     "date": "2027-06-06T18:30:00",
     "noTime": false,
     "venue": "The O2",
@@ -7160,90 +7050,6 @@
      {
       "src": "JamBase",
       "url": "https://www.jambase.com/show/david-guetta-o2-arena-20270606?utm_source=google&utm_medium=gac&source=ea"
-     }
-    ]
-   },
-   {
-    "artist": "David Guetta",
-    "date": "2027-07-03T02:00:00",
-    "noTime": false,
-    "venue": "Citadelle d'Arras",
-    "city": "Arras",
-    "cc": "FR",
-    "lat": 50.291,
-    "lng": 2.7775,
-    "links": [
-     {
-      "src": "JamBase",
-      "url": "https://www.jambase.com/festival/main-square-festival-2027?utm_source=google&utm_medium=gac&source=ea"
-     },
-     {
-      "src": "Bandsintown",
-      "url": "https://www.bandsintown.com/e/108781426?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
-     }
-    ]
-   },
-   {
-    "artist": "David Guetta",
-    "date": "2027-07-03T14:30:00",
-    "noTime": false,
-    "venue": "Citadelle d'Arras",
-    "city": "Arras",
-    "cc": "FR",
-    "lat": 50.291,
-    "lng": 2.7775,
-    "links": [
-     {
-      "src": "Bandsintown",
-      "url": "https://www.bandsintown.com/e/108781426?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
-     }
-    ]
-   },
-   {
-    "artist": "Hamza",
-    "date": "2018-10-11T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/hamza/idartiste/13596"
-     }
-    ]
-   },
-   {
-    "artist": "Motionless In White",
-    "date": "2027-06-17T17:00:00",
-    "noTime": false,
-    "venue": "Hellfest Festival",
-    "city": "Clisson",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Bandsintown",
-      "url": "https://www.bandsintown.com/e/109204830?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
-     }
-    ]
-   },
-   {
-    "artist": "Twenty One Pilots",
-    "date": "2025-04-24T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "See Tickets",
-      "url": "https://www.seetickets.com/fr/tg/tour/twenty-one-pilots/38046"
      }
     ]
    }
