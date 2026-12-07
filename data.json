@@ -1,5 +1,5 @@
 {
- "at": 1796569852515,
+ "at": 1796667645382,
  "spotifyAt": 1796393746214,
  "artists": [
   {
@@ -1605,78 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "Dayseeker",
-   "date": "2026-12-06T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Brixton",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.465355,
-   "lng": -0.115176,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/dayseeker-london-06-12-2026/event/3E006464AE2D48CA"
-    }
-   ],
-   "key": "dayseeker|2026-12-06|london",
-   "isNew": false
-  },
-  {
-   "artist": "Artemas",
-   "date": "2026-12-06T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.48684,
-   "lng": 13.42145,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/artemas-lovercore-getting-up-to-no-good-tour-tickets/1817532258?language=en-us"
-    }
-   ],
-   "key": "artemas|2026-12-06|berlin",
-   "isNew": false
-  },
-  {
-   "artist": "Henry Morris",
-   "date": "2026-12-06T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.48684,
-   "lng": 13.42145,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/artemas-lovercore-getting-up-to-no-good-tour-tickets/1817532258?language=en-us"
-    }
-   ],
-   "key": "henry morris|2026-12-06|berlin",
-   "isNew": false
-  },
-  {
-   "artist": "Ella Boh",
-   "date": "2026-12-06T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.48684,
-   "lng": 13.42145,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/artemas-lovercore-getting-up-to-no-good-tour-tickets/1817532258?language=en-us"
-    }
-   ],
-   "key": "ella boh|2026-12-06|berlin",
-   "isNew": false
-  },
-  {
    "artist": "Placebo",
    "date": "2026-12-07T18:30:00",
    "noTime": false,
@@ -1710,24 +1638,6 @@
     }
    ],
    "key": "artemas|2026-12-07|amsterdam",
-   "isNew": false
-  },
-  {
-   "artist": "VOILÀ",
-   "date": "2026-12-07T19:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.50814,
-   "lng": 13.45181,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/voila-presents-moonbloom-where-music-meets-magic-tickets/1946047121?language=en-us"
-    }
-   ],
-   "key": "voila|2026-12-07|berlin",
    "isNew": false
   },
   {
@@ -2829,6 +2739,60 @@
    "isNew": false
   },
   {
+   "artist": "bôa",
+   "date": "2027-03-01T19:30:00",
+   "noTime": false,
+   "venue": "Village Underground",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.523483,
+   "lng": -0.078007,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.universe.com/events/boa-tickets-BNDJ38?ref=ticketmaster"
+    }
+   ],
+   "key": "boa|2027-03-01|london",
+   "isNew": true
+  },
+  {
+   "artist": "bôa",
+   "date": "2027-03-02T19:00:00",
+   "noTime": false,
+   "venue": "Band On The Wall.",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.485235,
+   "lng": -2.234389,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.universe.com/events/boa-tickets-0QYZ4P?ref=ticketmaster"
+    }
+   ],
+   "key": "boa|2027-03-02|manchester",
+   "isNew": true
+  },
+  {
+   "artist": "bôa",
+   "date": "2027-03-03T19:00:00",
+   "noTime": false,
+   "venue": "Oran Mor",
+   "city": "Glasgow",
+   "cc": "GB",
+   "lat": 55.87738,
+   "lng": -4.289157,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/boa-twilight-anniversary-tour-glasgow-03-03-2027/event/36006582E4A299A0"
+    }
+   ],
+   "key": "boa|2027-03-03|glasgow",
+   "isNew": true
+  },
+  {
    "artist": "Nessa Barrett",
    "date": "2027-03-04T19:00:00",
    "noTime": false,
@@ -2863,6 +2827,24 @@
    ],
    "key": "nessa barrett|2027-03-05|glasgow",
    "isNew": false
+  },
+  {
+   "artist": "bôa",
+   "date": "2027-03-05T19:00:00",
+   "noTime": false,
+   "venue": "O2 Institute2 Birmingham",
+   "city": "Birmingham",
+   "cc": "GB",
+   "lat": 52.475756,
+   "lng": -1.887562,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/boa-birmingham-05-03-2027/event/3E00657EE9E377D3"
+    }
+   ],
+   "key": "boa|2027-03-05|birmingham",
+   "isNew": true
   },
   {
    "artist": "Nessa Barrett",
@@ -3676,7 +3658,7 @@
     }
    ],
    "key": "chase atlantic|2027-05-03|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Ravyn Lenae",
@@ -3712,7 +3694,7 @@
     }
    ],
    "key": "isabel larosa|2027-05-03|paris",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Ravyn Lenae",
@@ -6145,6 +6127,42 @@
    "isNew": false
   },
   {
+   "artist": "Spiritbox",
+   "date": "2027-07-10T12:00:00",
+   "noTime": false,
+   "venue": "The National Bowl",
+   "city": "Milton Keynes",
+   "cc": "GB",
+   "lat": 52.014768,
+   "lng": -0.756174,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/ozzfest-2027-milton-keynes-10-07-2027/event/3700655E9C484B8F"
+    }
+   ],
+   "key": "spiritbox|2027-07-10|milton keynes",
+   "isNew": true
+  },
+  {
+   "artist": "The Pretty Reckless",
+   "date": "2027-07-10T12:00:00",
+   "noTime": false,
+   "venue": "The National Bowl",
+   "city": "Milton Keynes",
+   "cc": "GB",
+   "lat": 52.014768,
+   "lng": -0.756174,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/ozzfest-2027-milton-keynes-10-07-2027/event/3700655E9C484B8F"
+    }
+   ],
+   "key": "the pretty reckless|2027-07-10|milton keynes",
+   "isNew": true
+  },
+  {
    "artist": "RAYE",
    "date": "2027-07-10T13:00:00",
    "noTime": false,
@@ -6415,6 +6433,24 @@
    "isNew": false
   },
   {
+   "artist": "Jennifer Lopez",
+   "date": "2027-07-31T18:30:00",
+   "noTime": false,
+   "venue": "The O2",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.501581,
+   "lng": 0.005519,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/jennifer-lopez-london-31-07-2027/event/350065878AD94EE6"
+    }
+   ],
+   "key": "jennifer lopez|2027-07-31|london",
+   "isNew": true
+  },
+  {
    "artist": "Harry Styles",
    "date": "2027-07-31T20:45:00",
    "noTime": false,
@@ -6539,6 +6575,42 @@
    ],
    "key": "two door cinema club|2027-08-07|halifax",
    "isNew": false
+  },
+  {
+   "artist": "Ne-Yo",
+   "date": "2027-08-08T12:00:00",
+   "noTime": false,
+   "venue": "The National Bowl",
+   "city": "Milton Keynes",
+   "cc": "GB",
+   "lat": 52.014768,
+   "lng": -0.756174,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/allout-festival-neyo-akon-ashanti-milton-keynes-08-08-2027/event/370065829D2D55F1"
+    }
+   ],
+   "key": "ne yo|2027-08-08|milton keynes",
+   "isNew": true
+  },
+  {
+   "artist": "Akon",
+   "date": "2027-08-08T12:00:00",
+   "noTime": false,
+   "venue": "The National Bowl",
+   "city": "Milton Keynes",
+   "cc": "GB",
+   "lat": 52.014768,
+   "lng": -0.756174,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/allout-festival-neyo-akon-ashanti-milton-keynes-08-08-2027/event/370065829D2D55F1"
+    }
+   ],
+   "key": "akon|2027-08-08|milton keynes",
+   "isNew": true
   },
   {
    "artist": "Bruno Mars",
