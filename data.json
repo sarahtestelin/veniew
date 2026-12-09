@@ -1,5 +1,5 @@
 {
- "at": 1796751415162,
+ "at": 1796846120603,
  "spotifyAt": 1796393746214,
  "artists": [
   {
@@ -1605,42 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "VOILÀ",
-   "date": "2026-12-08T19:30:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Hamburg",
-   "cc": "DE",
-   "lat": 53.55655,
-   "lng": 9.92913,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/voila-presents-moonbloom-where-music-meets-magic-tickets/1325974639?language=en-us"
-    }
-   ],
-   "key": "voila|2026-12-08|hamburg",
-   "isNew": false
-  },
-  {
-   "artist": "Muse",
-   "date": "2026-12-08T19:30:00",
-   "noTime": false,
-   "venue": "Hallenstadion",
-   "city": "Zürich",
-   "cc": "CH",
-   "lat": 47.41161,
-   "lng": 8.55166,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/1125567705?language=en-us"
-    }
-   ],
-   "key": "muse|2026-12-08|zurich",
-   "isNew": false
-  },
-  {
    "artist": "Gnarls Barkley",
    "date": "2026-12-09T19:00:00",
    "noTime": false,
@@ -1656,24 +1620,6 @@
     }
    ],
    "key": "gnarls barkley|2026-12-09|glasgow",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-09T20:00:00",
-   "noTime": false,
-   "venue": "Turbinenhalle 1",
-   "city": "Oberhausen",
-   "cc": "DE",
-   "lat": 51.48387,
-   "lng": 6.8656,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/2092490475?language=en-us"
-    }
-   ],
-   "key": "dayseeker|2026-12-09|oberhausen",
    "isNew": false
   },
   {
@@ -4396,7 +4342,7 @@
     }
    ],
    "key": "josman|2027-05-28|courgenay",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Fall Out Boy",
@@ -5263,6 +5209,24 @@
    "isNew": false
   },
   {
+   "artist": "5 Seconds of Summer",
+   "date": "2027-06-15T18:00:00",
+   "noTime": false,
+   "venue": "The Piece Hall",
+   "city": "Halifax",
+   "cc": "GB",
+   "lat": 53.721432,
+   "lng": -1.85657,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/5-seconds-of-summer-halifax-15-06-2027/event/3500656DC2996ABB"
+    }
+   ],
+   "key": "5 seconds of summer|2027-06-15|halifax",
+   "isNew": true
+  },
+  {
    "artist": "sace6",
    "date": "2027-06-15T19:00:00",
    "noTime": false,
@@ -5279,6 +5243,24 @@
    ],
    "key": "sace6|2027-06-15|london",
    "isNew": false
+  },
+  {
+   "artist": "5 Seconds of Summer",
+   "date": "2027-06-16T17:00:00",
+   "noTime": false,
+   "venue": "Cardiff Castle",
+   "city": "Cardiff",
+   "cc": "GB",
+   "lat": 51.481668,
+   "lng": -3.182167,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/5-seconds-of-summer-cardiff-16-06-2027/event/1F00657098342DB6"
+    }
+   ],
+   "key": "5 seconds of summer|2027-06-16|cardiff",
+   "isNew": true
   },
   {
    "artist": "Olly Murs",
@@ -6035,6 +6017,24 @@
    ],
    "key": "bruno mars|2027-07-04|manchester",
    "isNew": false
+  },
+  {
+   "artist": "5 Seconds of Summer",
+   "date": "2027-07-04T19:30:00",
+   "noTime": false,
+   "venue": "Zitadelle Mainz - Open Air",
+   "city": "Mainz am Rhein",
+   "cc": "DE",
+   "lat": 49.99388,
+   "lng": 8.27531,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/5-seconds-of-summer-everyones-a-star-part-ii-tickets/1819459824?language=en-us"
+    }
+   ],
+   "key": "5 seconds of summer|2027-07-04|mainz am rhein",
+   "isNew": true
   },
   {
    "artist": "Olly Murs",
