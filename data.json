@@ -1,5 +1,5 @@
 {
- "at": 1796846120603,
+ "at": 1796939742214,
  "spotifyAt": 1796393746214,
  "artists": [
   {
@@ -1605,24 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "Gnarls Barkley",
-   "date": "2026-12-09T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Glasgow",
-   "city": "Glasgow",
-   "cc": "GB",
-   "lat": 55.8504496,
-   "lng": -4.2587809,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/ceelo-green-performing-gnarls-barkley-to-glasgow-09-12-2026/event/3E006522E20D6A24"
-    }
-   ],
-   "key": "gnarls barkley|2026-12-09|glasgow",
-   "isNew": false
-  },
-  {
    "artist": "Artemas",
    "date": "2026-12-10T19:00:00",
    "noTime": false,
@@ -1638,24 +1620,6 @@
     }
    ],
    "key": "artemas|2026-12-10|edinburgh",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-10T20:00:00",
-   "noTime": false,
-   "venue": "Capitol",
-   "city": "Hannover",
-   "cc": "DE",
-   "lat": 52.36816,
-   "lng": 9.72061,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/1850646222?language=en-us"
-    }
-   ],
-   "key": "dayseeker|2026-12-10|hannover",
    "isNew": false
   },
   {
@@ -5224,7 +5188,7 @@
     }
    ],
    "key": "5 seconds of summer|2027-06-15|halifax",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "sace6",
@@ -5260,7 +5224,7 @@
     }
    ],
    "key": "5 seconds of summer|2027-06-16|cardiff",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olly Murs",
@@ -5621,6 +5585,24 @@
    ],
    "key": "pierce the veil|2027-06-23|berlin",
    "isNew": false
+  },
+  {
+   "artist": "5 Seconds of Summer",
+   "date": "2027-06-24T18:00:00",
+   "noTime": false,
+   "venue": "Eden Project",
+   "city": "St Austell",
+   "cc": "GB",
+   "lat": 50.359603,
+   "lng": -4.742786,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/5-seconds-of-summer-eden-sessions-st-austell-24-06-2027/event/1F00657EBB825FA0"
+    }
+   ],
+   "key": "5 seconds of summer|2027-06-24|st austell",
+   "isNew": true
   },
   {
    "artist": "sombr",
@@ -6034,6 +6016,24 @@
     }
    ],
    "key": "5 seconds of summer|2027-07-04|mainz am rhein",
+   "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-07-07T17:00:00",
+   "noTime": false,
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.484601,
+   "lng": -2.202709,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A"
+    }
+   ],
+   "key": "bruno mars|2027-07-07|manchester",
    "isNew": true
   },
   {
@@ -6181,6 +6181,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-07-13T19:00:00",
+   "noTime": false,
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "cc": "DE",
+   "lat": 48.21853,
+   "lng": 11.62503,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-07-13|munich",
+   "isNew": true
+  },
+  {
    "artist": "alt-J",
    "date": "2027-07-14T18:30:00",
    "noTime": false,
@@ -6197,6 +6215,24 @@
    ],
    "key": "alt j|2027-07-14|london",
    "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-07-14T19:00:00",
+   "noTime": false,
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "cc": "DE",
+   "lat": 48.21853,
+   "lng": 11.62503,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-07-14|munich",
+   "isNew": true
   },
   {
    "artist": "Olly Murs",
@@ -6487,6 +6523,24 @@
    "isNew": false
   },
   {
+   "artist": "Bruno Mars",
+   "date": "2027-08-05T20:00:00",
+   "noTime": false,
+   "venue": "Stadion Letzigrund",
+   "city": "Zürich",
+   "cc": "CH",
+   "lat": 47.38265,
+   "lng": 8.50377,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-08-05|zurich",
+   "isNew": true
+  },
+  {
    "artist": "Two Door Cinema Club",
    "date": "2027-08-06T18:00:00",
    "noTime": false,
@@ -6575,6 +6629,24 @@
    ],
    "key": "bruno mars|2027-08-08|barcelona",
    "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-08-10T20:30:00",
+   "noTime": false,
+   "venue": "Estadi Olímpic Lluis Companys",
+   "city": "Barcelona",
+   "cc": "ES",
+   "lat": 41.36476,
+   "lng": 2.15565,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-08-10|barcelona",
+   "isNew": true
   },
   {
    "artist": "David Guetta",
