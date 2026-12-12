@@ -1,5 +1,5 @@
 {
- "at": 1797029360577,
+ "at": 1797111054793,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -3294,7 +3294,7 @@
     }
    ],
    "key": "ren|2027-04-24|london",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Steve Lacy",
@@ -6052,7 +6052,7 @@
     }
    ],
    "key": "bruno mars|2027-07-08|manchester",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olly Murs",
@@ -6682,7 +6682,7 @@
     }
    ],
    "key": "bruno mars|2027-08-11|barcelona",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Artemas",
@@ -6700,7 +6700,7 @@
     }
    ],
    "key": "artemas|2027-08-20|biddinghuizen",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Two Door Cinema Club",
@@ -6718,7 +6718,7 @@
     }
    ],
    "key": "two door cinema club|2027-08-20|biddinghuizen",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Men I Trust",
@@ -6736,7 +6736,7 @@
     }
    ],
    "key": "men i trust|2027-08-20|biddinghuizen",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "David Guetta",
