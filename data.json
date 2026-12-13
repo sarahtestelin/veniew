@@ -1,5 +1,5 @@
 {
- "at": 1797111054793,
+ "at": 1797195150998,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -1606,42 +1606,6 @@
  "events": [
   {
    "artist": "Artemas",
-   "date": "2026-12-12T19:00:00",
-   "noTime": false,
-   "venue": "O2 Victoria Warehouse Manchester",
-   "city": "Manchester",
-   "cc": "GB",
-   "lat": 53.4643707,
-   "lng": -2.2853054,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-manchester-12-12-2026/event/3E006478EBCF5A9A"
-    }
-   ],
-   "key": "artemas|2026-12-12|manchester",
-   "isNew": false
-  },
-  {
-   "artist": "Henry Morris",
-   "date": "2026-12-12T19:00:00",
-   "noTime": false,
-   "venue": "O2 Victoria Warehouse Manchester",
-   "city": "Manchester",
-   "cc": "GB",
-   "lat": 53.4643707,
-   "lng": -2.2853054,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-manchester-12-12-2026/event/3E006478EBCF5A9A"
-    }
-   ],
-   "key": "henry morris|2026-12-12|manchester",
-   "isNew": false
-  },
-  {
-   "artist": "Artemas",
    "date": "2026-12-13T19:00:00",
    "noTime": false,
    "venue": "O2 Academy Birmingham",
@@ -1674,24 +1638,6 @@
     }
    ],
    "key": "henry morris|2026-12-13|birmingham",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-13T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.48684,
-   "lng": 13.42145,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/438787713?language=en-us"
-    }
-   ],
-   "key": "dayseeker|2026-12-13|berlin",
    "isNew": false
   },
   {
@@ -2503,6 +2449,24 @@
    ],
    "key": "bullet for my valentine|2027-02-26|london",
    "isNew": false
+  },
+  {
+   "artist": "d4vd",
+   "date": "2027-02-27T00:00:00",
+   "noTime": true,
+   "venue": "",
+   "city": "",
+   "cc": "FR",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=d4vd"
+    }
+   ],
+   "key": "d4vd|2027-02-27|",
+   "isNew": true
   },
   {
    "artist": "Bullet For My Valentine",
@@ -3487,10 +3451,6 @@
    "lng": null,
    "links": [
     {
-     "src": "Ticketmaster.fr",
-     "url": "https://www.ticketmaster.fr/fr/artiste/chase-atlantic/idartiste/19730"
-    },
-    {
      "src": "Live Nation",
      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
     }
@@ -3514,24 +3474,6 @@
     }
    ],
    "key": "ravyn lenae|2027-05-03|glasgow",
-   "isNew": false
-  },
-  {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-03T20:00:00",
-   "noTime": false,
-   "venue": "Accor Arena",
-   "city": "Paris",
-   "cc": "FR",
-   "lat": 48.8566,
-   "lng": 2.3522,
-   "links": [
-    {
-     "src": "JamBase",
-     "url": "https://www.jambase.com/show/chase-atlantic-accor-arena-20270503?utm_source=google&utm_medium=gac&source=ea"
-    }
-   ],
-   "key": "isabel larosa|2027-05-03|paris",
    "isNew": false
   },
   {
@@ -5137,6 +5079,24 @@
    "isNew": false
   },
   {
+   "artist": "Tame Impala",
+   "date": "2027-06-12T00:00:00",
+   "noTime": true,
+   "venue": "",
+   "city": "",
+   "cc": "FR",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/artiste/tame-impala/idartiste/267"
+    }
+   ],
+   "key": "tame impala|2027-06-12|",
+   "isNew": true
+  },
+  {
    "artist": "Fall Out Boy",
    "date": "2027-06-12T18:30:00",
    "noTime": false,
@@ -5693,6 +5653,24 @@
    ],
    "key": "muse|2027-06-26|london",
    "isNew": false
+  },
+  {
+   "artist": "David Guetta",
+   "date": "2027-06-27T00:00:00",
+   "noTime": true,
+   "venue": "",
+   "city": "",
+   "cc": "FR",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=david+guetta"
+    }
+   ],
+   "key": "david guetta|2027-06-27|",
+   "isNew": true
   },
   {
    "artist": "Muse",
@@ -6939,7 +6917,7 @@
  ],
  "serp": {
   "v": 3,
-  "at": 1796569852499,
+  "at": 1797195150981,
   "events": [
    {
     "artist": "Nessa Barrett",
@@ -6974,58 +6952,6 @@
     ]
    },
    {
-    "artist": "Lana Del Rey",
-    "date": "2020-02-23T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/lana-del-rey/idartiste/192"
-     }
-    ]
-   },
-   {
-    "artist": "Chase Atlantic",
-    "date": "2027-05-03T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/chase-atlantic/idartiste/19730"
-     },
-     {
-      "src": "Live Nation",
-      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
-     }
-    ]
-   },
-   {
-    "artist": "Chase Atlantic",
-    "date": "2027-05-03T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Live Nation",
-      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
-     }
-    ]
-   },
-   {
     "artist": "Lady Gaga",
     "date": "2025-11-13T00:00:00",
     "noTime": true,
@@ -7037,23 +6963,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/lady-gaga-concerts-2025?srsltid=AY6E961fSMm_E4QZX0vjvPGY1CFMnCSxb63T3C2hhLZTzNK4rRYU4vj0"
+      "url": "https://www.fnacspectacles.com/magazine/concerts/lady-gaga-concerts-2025?srsltid=AY6E961yw7EL2_-cHxbMqCDgdY5uD_62WhkCU71lObk4ZSovNX9cJ97W"
      }
     ]
    },
    {
-    "artist": "Isabel LaRosa",
-    "date": "2027-05-03T20:00:00",
-    "noTime": false,
-    "venue": "Accor Arena",
-    "city": "Paris",
+    "artist": "Chase Atlantic",
+    "date": "2027-05-03T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
     "cc": "FR",
-    "lat": 48.8566,
-    "lng": 2.3522,
+    "lat": null,
+    "lng": null,
     "links": [
      {
-      "src": "JamBase",
-      "url": "https://www.jambase.com/show/chase-atlantic-accor-arena-20270503?utm_source=google&utm_medium=gac&source=ea"
+      "src": "Live Nation",
+      "url": "https://www.livenation.fr/event/chase-atlantic-don-t-look-down-tour-paris-tickets-edp1713153"
      }
     ]
    },
@@ -7069,7 +6995,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E962N9zwkCV7alSRVbGAufBfpBVm2SzQq8gEPQYserIee8k1O0hgn"
+      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E961cBjeqYTIVfQQPwxDwSQuyhsBZg25Sms7fEMKY6gOvHicMOz_K"
+     }
+    ]
+   },
+   {
+    "artist": "Tame Impala",
+    "date": "2027-06-12T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/tame-impala/idartiste/267"
      }
     ]
    },
@@ -7085,13 +7027,13 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/en/artist/arctic-monkeys/?srsltid=AY6E963DyaL_azfqyRoxRD-cDXd1e49o1sEewYU2hP79xqgRKAp6jORY"
+      "url": "https://www.fnacspectacles.com/artist/arctic-monkeys/?srsltid=AY6E961zzHaTkPlIubI3DSCi-gpkpFDixlFbHkWMfa2BSQMgZ7M7Rb9Z"
      }
     ]
    },
    {
-    "artist": "Justin Bieber",
-    "date": "2023-03-06T00:00:00",
+    "artist": "d4vd",
+    "date": "2027-02-27T00:00:00",
     "noTime": true,
     "venue": "",
     "city": "",
@@ -7101,23 +7043,7 @@
     "links": [
      {
       "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/justin-bieber/idartiste/272"
-     }
-    ]
-   },
-   {
-    "artist": "London Grammar",
-    "date": "2024-10-31T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "See Tickets",
-      "url": "https://www.seetickets.com/fr/tg/tour/london-grammar/38978"
+      "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=d4vd"
      }
     ]
    },
@@ -7138,40 +7064,8 @@
     ]
    },
    {
-    "artist": "Linkin Park",
-    "date": "2025-07-11T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/linkin-park-concert-2025?srsltid=AY6E962gI-eYgjG6sJcJ0YQ3RFrpgAEaPMTYpN54puy1XmTLSnuGyO6r"
-     }
-    ]
-   },
-   {
-    "artist": "Hamza",
-    "date": "2018-10-11T00:00:00",
-    "noTime": true,
-    "venue": "",
-    "city": "",
-    "cc": "FR",
-    "lat": null,
-    "lng": null,
-    "links": [
-     {
-      "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/hamza/idartiste/13596"
-     }
-    ]
-   },
-   {
     "artist": "David Guetta",
-    "date": "2026-12-31T21:00:00",
+    "date": "2026-12-31T19:00:00",
     "noTime": false,
     "venue": "Fontainebleau Miami Beach",
     "city": "Miami Beach",
@@ -7213,7 +7107,7 @@
     "links": [
      {
       "src": "Bandsintown",
-      "url": "https://www.bandsintown.com/e/109237265?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
+      "url": "https://www.bandsintown.com/f/242743?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea"
      }
     ]
    },
@@ -7230,6 +7124,38 @@
      {
       "src": "JamBase",
       "url": "https://www.jambase.com/show/david-guetta-o2-arena-20270606?utm_source=google&utm_medium=gac&source=ea"
+     }
+    ]
+   },
+   {
+    "artist": "David Guetta",
+    "date": "2027-06-27T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=david+guetta"
+     }
+    ]
+   },
+   {
+    "artist": "Hozier",
+    "date": "2023-11-29T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "See Tickets",
+      "url": "https://www.seetickets.com/fr/tg/tour/hozier/31233"
      }
     ]
    }
