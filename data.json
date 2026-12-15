@@ -1,5 +1,5 @@
 {
- "at": 1797195150998,
+ "at": 1797294123880,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -1605,78 +1605,6 @@
  ],
  "events": [
   {
-   "artist": "Artemas",
-   "date": "2026-12-13T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Birmingham",
-   "city": "Birmingham",
-   "cc": "GB",
-   "lat": 52.473277,
-   "lng": -1.900215,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-birmingham-13-12-2026/event/3E006477E80E4652"
-    }
-   ],
-   "key": "artemas|2026-12-13|birmingham",
-   "isNew": false
-  },
-  {
-   "artist": "Henry Morris",
-   "date": "2026-12-13T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Birmingham",
-   "city": "Birmingham",
-   "cc": "GB",
-   "lat": 52.473277,
-   "lng": -1.900215,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-birmingham-13-12-2026/event/3E006477E80E4652"
-    }
-   ],
-   "key": "henry morris|2026-12-13|birmingham",
-   "isNew": false
-  },
-  {
-   "artist": "Artemas",
-   "date": "2026-12-14T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Brixton",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.465355,
-   "lng": -0.115176,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-london-14-12-2026/event/3E006479C2E05A34"
-    }
-   ],
-   "key": "artemas|2026-12-14|london",
-   "isNew": false
-  },
-  {
-   "artist": "Henry Morris",
-   "date": "2026-12-14T19:00:00",
-   "noTime": false,
-   "venue": "O2 Academy Brixton",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.465355,
-   "lng": -0.115176,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/artemas-getting-up-to-no-good-london-14-12-2026/event/3E006479C2E05A34"
-    }
-   ],
-   "key": "henry morris|2026-12-14|london",
-   "isNew": false
-  },
-  {
    "artist": "Dayseeker",
    "date": "2026-12-16T19:00:00",
    "noTime": false,
@@ -2466,7 +2394,7 @@
     }
    ],
    "key": "d4vd|2027-02-27|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Bullet For My Valentine",
@@ -5094,7 +5022,7 @@
     }
    ],
    "key": "tame impala|2027-06-12|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Fall Out Boy",
@@ -5670,7 +5598,7 @@
     }
    ],
    "key": "david guetta|2027-06-27|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Muse",
@@ -6553,6 +6481,24 @@
    ],
    "key": "two door cinema club|2027-08-06|scarborough",
    "isNew": false
+  },
+  {
+   "artist": "Black Eyed Peas",
+   "date": "2027-08-06T20:00:00",
+   "noTime": false,
+   "venue": "Lokschuppen",
+   "city": "Dillingen",
+   "cc": "DE",
+   "lat": 49.35992,
+   "lng": 6.72707,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/black-eyed-peas-live-2027-tickets/3555861?language=en-us"
+    }
+   ],
+   "key": "black eyed peas|2027-08-06|dillingen",
+   "isNew": true
   },
   {
    "artist": "Two Door Cinema Club",
