@@ -1,5 +1,5 @@
 {
- "at": 1797294123880,
+ "at": 1797385962503,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -3061,6 +3061,24 @@
    ],
    "key": "chase atlantic|2027-04-16|cologne",
    "isNew": false
+  },
+  {
+   "artist": "Ren",
+   "date": "2027-04-17T18:30:00",
+   "noTime": false,
+   "venue": "OVO Arena Wembley",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.557918,
+   "lng": -0.283527,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/ren-london-17-04-2027/event/3700658FD6E63B93"
+    }
+   ],
+   "key": "ren|2027-04-17|london",
+   "isNew": true
   },
   {
    "artist": "Olivia Rodrigo",
@@ -6498,7 +6516,7 @@
     }
    ],
    "key": "black eyed peas|2027-08-06|dillingen",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Two Door Cinema Club",
