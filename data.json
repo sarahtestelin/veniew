@@ -1,5 +1,5 @@
 {
- "at": 1797385962503,
+ "at": 1797509901408,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -1606,24 +1606,6 @@
  "events": [
   {
    "artist": "Dayseeker",
-   "date": "2026-12-16T19:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Munich",
-   "cc": "DE",
-   "lat": 48.12444,
-   "lng": 11.60731,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/849559499?language=en-us"
-    }
-   ],
-   "key": "dayseeker|2026-12-16|munich",
-   "isNew": false
-  },
-  {
-   "artist": "Dayseeker",
    "date": "2026-12-18T19:00:00",
    "noTime": false,
    "venue": "Melkweg",
@@ -2883,6 +2865,24 @@
    "isNew": false
   },
   {
+   "artist": "Vana",
+   "date": "2027-04-05T18:30:00",
+   "noTime": false,
+   "venue": "Melkweg",
+   "city": "Amsterdam",
+   "cc": "NL",
+   "lat": 52.36483,
+   "lng": 4.88127,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.nl/event/northlane-tickets/1904878866?language=en-us"
+    }
+   ],
+   "key": "vana|2027-04-05|amsterdam",
+   "isNew": true
+  },
+  {
    "artist": "Olivia Rodrigo",
    "date": "2027-04-06T18:00:00",
    "noTime": false,
@@ -2935,6 +2935,24 @@
    ],
    "key": "olivia rodrigo|2027-04-09|london",
    "isNew": false
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-09T19:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Stuttgart",
+   "cc": "DE",
+   "lat": 48.76755,
+   "lng": 9.25173,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/northlane-tickets/2084860557?language=en-us"
+    }
+   ],
+   "key": "vana|2027-04-09|stuttgart",
+   "isNew": true
   },
   {
    "artist": "Olivia Rodrigo",
@@ -3027,6 +3045,24 @@
    "isNew": false
   },
   {
+   "artist": "Vana",
+   "date": "2027-04-16T19:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Berlin",
+   "cc": "DE",
+   "lat": 52.48684,
+   "lng": 13.42145,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/northlane-tickets/1566267434?language=en-us"
+    }
+   ],
+   "key": "vana|2027-04-16|berlin",
+   "isNew": true
+  },
+  {
    "artist": "Isabel LaRosa",
    "date": "2027-04-16T20:00:00",
    "noTime": false,
@@ -3063,6 +3099,24 @@
    "isNew": false
   },
   {
+   "artist": "Vana",
+   "date": "2027-04-17T18:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Hamburg",
+   "cc": "DE",
+   "lat": 53.55119,
+   "lng": 9.95788,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/northlane-tickets/356210496?language=en-us"
+    }
+   ],
+   "key": "vana|2027-04-17|hamburg",
+   "isNew": true
+  },
+  {
    "artist": "Ren",
    "date": "2027-04-17T18:30:00",
    "noTime": false,
@@ -3078,6 +3132,24 @@
     }
    ],
    "key": "ren|2027-04-17|london",
+   "isNew": false
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-18T19:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Cologne",
+   "cc": "DE",
+   "lat": 50.96579,
+   "lng": 7.01208,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/northlane-tickets/902651058?language=en-us"
+    }
+   ],
+   "key": "vana|2027-04-18|cologne",
    "isNew": true
   },
   {
@@ -3117,6 +3189,60 @@
    "isNew": false
   },
   {
+   "artist": "Vana",
+   "date": "2027-04-20T19:00:00",
+   "noTime": false,
+   "venue": "O2 Academy Bristol",
+   "city": "Bristol",
+   "cc": "GB",
+   "lat": 51.454142,
+   "lng": -2.600849,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/northlane-bristol-20-04-2027/event/3E006587C1E944E7"
+    }
+   ],
+   "key": "vana|2027-04-20|bristol",
+   "isNew": true
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-21T18:30:00",
+   "noTime": false,
+   "venue": "Galvanizers SWG3",
+   "city": "Glasgow",
+   "cc": "GB",
+   "lat": 55.863711,
+   "lng": -4.298214,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/northlane-glasgow-21-04-2027/event/36006572CF1B8639"
+    }
+   ],
+   "key": "vana|2027-04-21|glasgow",
+   "isNew": true
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-22T19:00:00",
+   "noTime": false,
+   "venue": "O2 Ritz Manchester",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.474423,
+   "lng": -2.243098,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/northlane-manchester-22-04-2027/event/3E006588A70D38BA"
+    }
+   ],
+   "key": "vana|2027-04-22|manchester",
+   "isNew": true
+  },
+  {
    "artist": "Isabel LaRosa",
    "date": "2027-04-22T20:00:00",
    "noTime": false,
@@ -3151,6 +3277,24 @@
    ],
    "key": "chase atlantic|2027-04-22|berlin",
    "isNew": false
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-23T18:00:00",
+   "noTime": false,
+   "venue": "O2 Institute Birmingham",
+   "city": "Birmingham",
+   "cc": "GB",
+   "lat": 52.475756,
+   "lng": -1.887562,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/northlane-birmingham-23-04-2027/event/3E0065849E0B422A"
+    }
+   ],
+   "key": "vana|2027-04-23|birmingham",
+   "isNew": true
   },
   {
    "artist": "Isabel LaRosa",
@@ -3205,6 +3349,24 @@
    ],
    "key": "ren|2027-04-24|london",
    "isNew": false
+  },
+  {
+   "artist": "Vana",
+   "date": "2027-04-24T19:00:00",
+   "noTime": false,
+   "venue": "O2 Forum Kentish Town",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.552039,
+   "lng": -0.14193,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/northlane-london-24-04-2027/event/3E006588B9E7478C"
+    }
+   ],
+   "key": "vana|2027-04-24|london",
+   "isNew": true
   },
   {
    "artist": "Steve Lacy",
@@ -6373,6 +6535,24 @@
    ],
    "key": "jennifer lopez|2027-07-31|london",
    "isNew": false
+  },
+  {
+   "artist": "Bruno Mars",
+   "date": "2027-07-31T19:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Frankfurt am Main",
+   "cc": "DE",
+   "lat": 50.06859,
+   "lng": 8.64544,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us"
+    }
+   ],
+   "key": "bruno mars|2027-07-31|frankfurt am main",
+   "isNew": true
   },
   {
    "artist": "Harry Styles",
