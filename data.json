@@ -1,5 +1,5 @@
 {
- "at": 1797509901408,
+ "at": 1797595013691,
  "spotifyAt": 1797029264518,
  "artists": [
   {
@@ -2880,7 +2880,7 @@
     }
    ],
    "key": "vana|2027-04-05|amsterdam",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olivia Rodrigo",
@@ -2952,7 +2952,7 @@
     }
    ],
    "key": "vana|2027-04-09|stuttgart",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olivia Rodrigo",
@@ -3060,7 +3060,7 @@
     }
    ],
    "key": "vana|2027-04-16|berlin",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Isabel LaRosa",
@@ -3114,7 +3114,7 @@
     }
    ],
    "key": "vana|2027-04-17|hamburg",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Ren",
@@ -3150,7 +3150,7 @@
     }
    ],
    "key": "vana|2027-04-18|cologne",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Olivia Rodrigo",
@@ -3204,7 +3204,7 @@
     }
    ],
    "key": "vana|2027-04-20|bristol",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Vana",
@@ -3222,7 +3222,7 @@
     }
    ],
    "key": "vana|2027-04-21|glasgow",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Vana",
@@ -3240,7 +3240,7 @@
     }
    ],
    "key": "vana|2027-04-22|manchester",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Isabel LaRosa",
@@ -3294,7 +3294,7 @@
     }
    ],
    "key": "vana|2027-04-23|birmingham",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Isabel LaRosa",
@@ -3366,7 +3366,7 @@
     }
    ],
    "key": "vana|2027-04-24|london",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Steve Lacy",
@@ -6548,11 +6548,11 @@
    "links": [
     {
      "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us"
+     "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-%7C-business-seat-package-tickets/2049270138?language=en-us"
     }
    ],
    "key": "bruno mars|2027-07-31|frankfurt am main",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Harry Styles",
