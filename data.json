@@ -1,6 +1,6 @@
 {
- "at": 1797595013691,
- "spotifyAt": 1797029264518,
+ "at": 1797679657096,
+ "spotifyAt": 1797679561184,
  "artists": [
   {
    "name": "The Neighbourhood",
@@ -20,31 +20,31 @@
   },
   {
    "name": "Henry Morris",
-   "score": 79
+   "score": 78
+  },
+  {
+   "name": "Lady Gaga",
+   "score": 76
   },
   {
    "name": "Lana Del Rey",
    "score": 71
   },
   {
-   "name": "Lady Gaga",
+   "name": "PLVTINUM",
+   "score": 67
+  },
+  {
+   "name": "Chase Atlantic",
    "score": 66
   },
   {
    "name": "Catch Your Breath",
-   "score": 61
+   "score": 62
   },
   {
    "name": "Isabel LaRosa",
    "score": 59
-  },
-  {
-   "name": "Chase Atlantic",
-   "score": 58
-  },
-  {
-   "name": "PLVTINUM",
-   "score": 56
   },
   {
    "name": "Rihanna",
@@ -75,11 +75,23 @@
    "score": 47
   },
   {
+   "name": "Dutch Melrose",
+   "score": 47
+  },
+  {
    "name": "Tame Impala",
    "score": 46
   },
   {
+   "name": "Linkin Park",
+   "score": 45
+  },
+  {
    "name": "Ari Abdul",
+   "score": 44
+  },
+  {
+   "name": "Jutes",
    "score": 44
   },
   {
@@ -87,16 +99,8 @@
    "score": 43
   },
   {
-   "name": "Jutes",
-   "score": 43
-  },
-  {
    "name": "Justin Bieber",
    "score": 40
-  },
-  {
-   "name": "Dutch Melrose",
-   "score": 37
   },
   {
    "name": "Kanye West",
@@ -104,7 +108,7 @@
   },
   {
    "name": "London Grammar",
-   "score": 36
+   "score": 35
   },
   {
    "name": "d4vd",
@@ -115,19 +119,15 @@
    "score": 34
   },
   {
-   "name": "Linkin Park",
-   "score": 34
-  },
-  {
    "name": "Hamza",
    "score": 33
   },
   {
-   "name": "Katy Perry",
+   "name": "David Guetta",
    "score": 33
   },
   {
-   "name": "David Guetta",
+   "name": "Katy Perry",
    "score": 33
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "name": "Mr.Kitty",
-   "score": 28
+   "score": 29
   },
   {
    "name": "Damso",
@@ -151,10 +151,6 @@
    "score": 26
   },
   {
-   "name": "Lisp",
-   "score": 26
-  },
-  {
    "name": "Fall Out Boy",
    "score": 26
   },
@@ -163,11 +159,19 @@
    "score": 26
   },
   {
+   "name": "Lisp",
+   "score": 25
+  },
+  {
    "name": "Haiden Henderson",
    "score": 25
   },
   {
    "name": "Asal",
+   "score": 25
+  },
+  {
+   "name": "Tate McRae",
    "score": 25
   },
   {
@@ -179,31 +183,23 @@
    "score": 23
   },
   {
-   "name": "Eve",
-   "score": 23
-  },
-  {
-   "name": "Tate McRae",
-   "score": 23
-  },
-  {
    "name": "Ellie Goulding",
    "score": 23
   },
   {
-   "name": "Golden Cats",
-   "score": 22
+   "name": "Eve",
+   "score": 23
   },
   {
    "name": "Pitbull",
    "score": 22
   },
   {
-   "name": "Justin Timberlake",
+   "name": "GIMS",
    "score": 22
   },
   {
-   "name": "GIMS",
+   "name": "Justin Timberlake",
    "score": 22
   },
   {
@@ -215,7 +211,7 @@
    "score": 21
   },
   {
-   "name": "Nekfeu",
+   "name": "Billie Eilish",
    "score": 20
   },
   {
@@ -223,15 +219,15 @@
    "score": 20
   },
   {
-   "name": "Billie Eilish",
-   "score": 20
-  },
-  {
-   "name": "Fauve",
+   "name": "Nekfeu",
    "score": 19
   },
   {
    "name": "Twenty One Pilots",
+   "score": 19
+  },
+  {
+   "name": "Fauve",
    "score": 19
   },
   {
@@ -240,14 +236,10 @@
   },
   {
    "name": "Bruno Mars",
-   "score": 18
+   "score": 19
   },
   {
    "name": "Calvin Harris",
-   "score": 18
-  },
-  {
-   "name": "Spiritbox",
    "score": 18
   },
   {
@@ -271,6 +263,10 @@
    "score": 16
   },
   {
+   "name": "Xenia",
+   "score": 16
+  },
+  {
    "name": "Kae",
    "score": 15
   },
@@ -283,11 +279,11 @@
    "score": 15
   },
   {
-   "name": "MARINA",
+   "name": "akiaura",
    "score": 14
   },
   {
-   "name": "akiaura",
+   "name": "MARINA",
    "score": 14
   },
   {
@@ -295,19 +291,7 @@
    "score": 14
   },
   {
-   "name": "The Killers",
-   "score": 14
-  },
-  {
-   "name": "Night Tapes",
-   "score": 13
-  },
-  {
    "name": "Ex Habit",
-   "score": 13
-  },
-  {
-   "name": "Colorblind",
    "score": 13
   },
   {
@@ -329,6 +313,18 @@
   {
    "name": "Tatsuya Kitani",
    "score": 13
+  },
+  {
+   "name": "The Killers",
+   "score": 13
+  },
+  {
+   "name": "Colorblind",
+   "score": 12
+  },
+  {
+   "name": "Golden Cats",
+   "score": 12
   },
   {
    "name": "noise dept.",
@@ -355,7 +351,7 @@
    "score": 12
   },
   {
-   "name": "ridgeclub",
+   "name": "Night Tapes",
    "score": 11
   },
   {
@@ -388,6 +384,10 @@
   },
   {
    "name": "VICE MONRÖE",
+   "score": 11
+  },
+  {
+   "name": "ridgeclub",
    "score": 11
   },
   {
@@ -521,6 +521,10 @@
   {
    "name": "YOASOBI",
    "score": 8
+  },
+  {
+   "name": "Spiritbox",
+   "score": 7
   },
   {
    "name": "Ellise",
@@ -907,6 +911,10 @@
    "score": 5
   },
   {
+   "name": "Adele",
+   "score": 5
+  },
+  {
    "name": "Little Mix",
    "score": 5
   },
@@ -936,10 +944,6 @@
   },
   {
    "name": "TK from Ling tosite sigure",
-   "score": 5
-  },
-  {
-   "name": "Xenia",
    "score": 5
   },
   {
@@ -1179,10 +1183,6 @@
    "score": 4
   },
   {
-   "name": "Adele",
-   "score": 4
-  },
-  {
    "name": "Ty Dolla $ign",
    "score": 4
   },
@@ -1264,10 +1264,6 @@
   },
   {
    "name": "ABBA",
-   "score": 4
-  },
-  {
-   "name": "RAYE",
    "score": 4
   },
   {
@@ -1601,27 +1597,13 @@
   {
    "name": "Olly Murs",
    "score": 3
+  },
+  {
+   "name": "Wyclef Jean",
+   "score": 3
   }
  ],
  "events": [
-  {
-   "artist": "Dayseeker",
-   "date": "2026-12-18T19:00:00",
-   "noTime": false,
-   "venue": "Melkweg",
-   "city": "Amsterdam",
-   "cc": "NL",
-   "lat": 52.36483,
-   "lng": 4.88127,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/dayseeker-tickets/1473400165?language=en-us"
-    }
-   ],
-   "key": "dayseeker|2026-12-18|amsterdam",
-   "isNew": false
-  },
   {
    "artist": "Catch Your Breath",
    "date": "2027-01-15T19:00:00",
@@ -3009,24 +2991,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-04-15T20:00:00",
-   "noTime": false,
-   "venue": "Olympiahalle",
-   "city": "Munich",
-   "cc": "DE",
-   "lat": 48.17388,
-   "lng": 11.54549,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1755489104?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-04-15|munich",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-04-15T20:00:00",
    "noTime": false,
@@ -3042,6 +3006,24 @@
     }
    ],
    "key": "chase atlantic|2027-04-15|munich",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-04-15T20:00:00",
+   "noTime": false,
+   "venue": "Olympiahalle",
+   "city": "Munich",
+   "cc": "DE",
+   "lat": 48.17388,
+   "lng": 11.54549,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1755489104?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-04-15|munich",
    "isNew": false
   },
   {
@@ -3063,24 +3045,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-04-16T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Cologne",
-   "cc": "DE",
-   "lat": 50.93855,
-   "lng": 6.97988,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/351310848?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-04-16|cologne",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-04-16T20:00:00",
    "noTime": false,
@@ -3096,6 +3060,24 @@
     }
    ],
    "key": "chase atlantic|2027-04-16|cologne",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-04-16T20:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Cologne",
+   "cc": "DE",
+   "lat": 50.93855,
+   "lng": 6.97988,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/351310848?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-04-16|cologne",
    "isNew": false
   },
   {
@@ -3243,24 +3225,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-04-22T20:00:00",
-   "noTime": false,
-   "venue": "Uber Arena",
-   "city": "Berlin",
-   "cc": "DE",
-   "lat": 52.50573,
-   "lng": 13.44314,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/2069742265?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-04-22|berlin",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-04-22T20:00:00",
    "noTime": false,
@@ -3276,6 +3240,24 @@
     }
    ],
    "key": "chase atlantic|2027-04-22|berlin",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-04-22T20:00:00",
+   "noTime": false,
+   "venue": "Uber Arena",
+   "city": "Berlin",
+   "cc": "DE",
+   "lat": 52.50573,
+   "lng": 13.44314,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/2069742265?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-04-22|berlin",
    "isNew": false
   },
   {
@@ -3297,24 +3279,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-04-23T20:00:00",
-   "noTime": false,
-   "venue": "",
-   "city": "Frankfurt am Main",
-   "cc": "DE",
-   "lat": 50.11233,
-   "lng": 8.65073,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1660765268?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-04-23|frankfurt am main",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-04-23T20:00:00",
    "noTime": false,
@@ -3330,6 +3294,24 @@
     }
    ],
    "key": "chase atlantic|2027-04-23|frankfurt am main",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-04-23T20:00:00",
+   "noTime": false,
+   "venue": "",
+   "city": "Frankfurt am Main",
+   "cc": "DE",
+   "lat": 50.11233,
+   "lng": 8.65073,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1660765268?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-04-23|frankfurt am main",
    "isNew": false
   },
   {
@@ -3387,24 +3369,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-04-26T20:00:00",
-   "noTime": false,
-   "venue": "Barclays Arena",
-   "city": "Hamburg",
-   "cc": "DE",
-   "lat": 53.58894,
-   "lng": 9.899,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1274856160?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-04-26|hamburg",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-04-26T20:00:00",
    "noTime": false,
@@ -3420,6 +3384,24 @@
     }
    ],
    "key": "chase atlantic|2027-04-26|hamburg",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-04-26T20:00:00",
+   "noTime": false,
+   "venue": "Barclays Arena",
+   "city": "Hamburg",
+   "cc": "DE",
+   "lat": 53.58894,
+   "lng": 9.899,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-tickets/1274856160?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-04-26|hamburg",
    "isNew": false
   },
   {
@@ -3495,24 +3477,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-02T20:00:00",
-   "noTime": false,
-   "venue": "Hallenstadion",
-   "city": "Zürich",
-   "cc": "CH",
-   "lat": 47.41161,
-   "lng": 8.55166,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.ch/event/chase-atlantic--dont-look-down-tour-tickets/566976013?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-05-02|zurich",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-02T20:00:00",
    "noTime": false,
@@ -3528,6 +3492,24 @@
     }
    ],
    "key": "chase atlantic|2027-05-02|zurich",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-02T20:00:00",
+   "noTime": false,
+   "venue": "Hallenstadion",
+   "city": "Zürich",
+   "cc": "CH",
+   "lat": 47.41161,
+   "lng": 8.55166,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.ch/event/chase-atlantic--dont-look-down-tour-tickets/566976013?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-05-02|zurich",
    "isNew": false
   },
   {
@@ -3621,24 +3603,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-05T20:00:00",
-   "noTime": false,
-   "venue": "Ziggo Dome",
-   "city": "Amsterdam",
-   "cc": "NL",
-   "lat": 52.31395,
-   "lng": 4.93837,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/chase-atlantic--dont-look-down-tour-tickets/989546312?language=en-us"
-    }
-   ],
-   "key": "isabel larosa|2027-05-05|amsterdam",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-05T20:00:00",
    "noTime": false,
@@ -3654,6 +3618,24 @@
     }
    ],
    "key": "chase atlantic|2027-05-05|amsterdam",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-05T20:00:00",
+   "noTime": false,
+   "venue": "Ziggo Dome",
+   "city": "Amsterdam",
+   "cc": "NL",
+   "lat": 52.31395,
+   "lng": 4.93837,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.nl/event/chase-atlantic--dont-look-down-tour-tickets/989546312?language=en-us"
+    }
+   ],
+   "key": "isabel larosa|2027-05-05|amsterdam",
    "isNew": false
   },
   {
@@ -3675,24 +3657,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-06T18:30:00",
-   "noTime": false,
-   "venue": "AFAS Dome",
-   "city": "Merksem (Antwerpen)",
-   "cc": "BE",
-   "lat": 51.23024,
-   "lng": 4.44176,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.be/event/chase-atlantic--dont-look-down-tour-tickets/1023491974"
-    }
-   ],
-   "key": "isabel larosa|2027-05-06|merksem antwerpen",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-06T18:30:00",
    "noTime": false,
@@ -3708,6 +3672,24 @@
     }
    ],
    "key": "chase atlantic|2027-05-06|merksem antwerpen",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-06T18:30:00",
+   "noTime": false,
+   "venue": "AFAS Dome",
+   "city": "Merksem (Antwerpen)",
+   "cc": "BE",
+   "lat": 51.23024,
+   "lng": 4.44176,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.be/event/chase-atlantic--dont-look-down-tour-tickets/1023491974"
+    }
+   ],
+   "key": "isabel larosa|2027-05-06|merksem antwerpen",
    "isNew": false
   },
   {
@@ -3819,24 +3801,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-10T18:30:00",
-   "noTime": false,
-   "venue": "OVO Hydro",
-   "city": "Glasgow",
-   "cc": "GB",
-   "lat": 55.86087,
-   "lng": -4.288154,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-glasgow-10-05-2027/event/3600657990243C4A"
-    }
-   ],
-   "key": "isabel larosa|2027-05-10|glasgow",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-10T18:30:00",
    "noTime": false,
@@ -3855,6 +3819,24 @@
    "isNew": false
   },
   {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-10T18:30:00",
+   "noTime": false,
+   "venue": "OVO Hydro",
+   "city": "Glasgow",
+   "cc": "GB",
+   "lat": 55.86087,
+   "lng": -4.288154,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-glasgow-10-05-2027/event/3600657990243C4A"
+    }
+   ],
+   "key": "isabel larosa|2027-05-10|glasgow",
+   "isNew": false
+  },
+  {
    "artist": "Charlotte Cardin",
    "date": "2027-05-10T20:00:00",
    "noTime": false,
@@ -3870,24 +3852,6 @@
     }
    ],
    "key": "charlotte cardin|2027-05-10|berlin",
-   "isNew": false
-  },
-  {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-11T12:00:00",
-   "noTime": false,
-   "venue": "Utilita Arena Birmingham",
-   "city": "Birmingham",
-   "cc": "GB",
-   "lat": 52.479932,
-   "lng": -1.914924,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-birmingham-11-05-2027/event/230065789D7B0CA3"
-    }
-   ],
-   "key": "isabel larosa|2027-05-11|birmingham",
    "isNew": false
   },
   {
@@ -3910,20 +3874,20 @@
   },
   {
    "artist": "Isabel LaRosa",
-   "date": "2027-05-13T18:30:00",
+   "date": "2027-05-11T12:00:00",
    "noTime": false,
-   "venue": "The O2",
-   "city": "London",
+   "venue": "Utilita Arena Birmingham",
+   "city": "Birmingham",
    "cc": "GB",
-   "lat": 51.501581,
-   "lng": 0.005519,
+   "lat": 52.479932,
+   "lng": -1.914924,
    "links": [
     {
      "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-london-13-05-2027/event/35006577F55792D9"
+     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-birmingham-11-05-2027/event/230065789D7B0CA3"
     }
    ],
-   "key": "isabel larosa|2027-05-13|london",
+   "key": "isabel larosa|2027-05-11|birmingham",
    "isNew": false
   },
   {
@@ -3945,6 +3909,24 @@
    "isNew": false
   },
   {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-13T18:30:00",
+   "noTime": false,
+   "venue": "The O2",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.501581,
+   "lng": 0.005519,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-london-13-05-2027/event/35006577F55792D9"
+    }
+   ],
+   "key": "isabel larosa|2027-05-13|london",
+   "isNew": false
+  },
+  {
    "artist": "Olly Murs",
    "date": "2027-05-14T18:00:00",
    "noTime": false,
@@ -3963,24 +3945,6 @@
    "isNew": false
   },
   {
-   "artist": "Isabel LaRosa",
-   "date": "2027-05-14T19:30:00",
-   "noTime": false,
-   "venue": "Co-op Live",
-   "city": "Manchester",
-   "cc": "GB",
-   "lat": 53.48661136,
-   "lng": -2.1995797,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-manchester-14-05-2027/event/37006575CE8E8805"
-    }
-   ],
-   "key": "isabel larosa|2027-05-14|manchester",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-14T19:30:00",
    "noTime": false,
@@ -3996,6 +3960,24 @@
     }
    ],
    "key": "chase atlantic|2027-05-14|manchester",
+   "isNew": false
+  },
+  {
+   "artist": "Isabel LaRosa",
+   "date": "2027-05-14T19:30:00",
+   "noTime": false,
+   "venue": "Co-op Live",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.48661136,
+   "lng": -2.1995797,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/chase-atlantic-dont-look-down-tour-manchester-14-05-2027/event/37006575CE8E8805"
+    }
+   ],
+   "key": "isabel larosa|2027-05-14|manchester",
    "isNew": false
   },
   {
@@ -5385,24 +5367,6 @@
    "isNew": false
   },
   {
-   "artist": "RAYE",
-   "date": "2027-06-18T12:00:00",
-   "noTime": false,
-   "venue": "Megaland",
-   "city": "Landgraaf",
-   "cc": "NL",
-   "lat": 50.88219,
-   "lng": 6.02,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.nl/event/pinkpop-2027-%7C-friday-tickets/1090844034?language=en-us"
-    }
-   ],
-   "key": "raye|2027-06-18|landgraaf",
-   "isNew": false
-  },
-  {
    "artist": "Bastille",
    "date": "2027-06-18T12:00:00",
    "noTime": false,
@@ -5724,24 +5688,6 @@
     }
    ],
    "key": "sombr|2027-06-25|london",
-   "isNew": false
-  },
-  {
-   "artist": "RAYE",
-   "date": "2027-06-26T00:00:00",
-   "noTime": true,
-   "venue": "Festivalpark Werchter",
-   "city": "Werchter",
-   "cc": "BE",
-   "lat": 50.97278,
-   "lng": 4.70007,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.be/event/werchter-boutique-2027-tickets/129853619"
-    }
-   ],
-   "key": "raye|2027-06-26|werchter",
    "isNew": false
   },
   {
@@ -6213,24 +6159,6 @@
    "isNew": false
   },
   {
-   "artist": "RAYE",
-   "date": "2027-07-10T13:00:00",
-   "noTime": false,
-   "venue": "Hyde Park",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.507432,
-   "lng": -0.165708,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/amex-presents-bst-hyde-park-raye-london-10-07-2027/event/37006557C296BE77"
-    }
-   ],
-   "key": "raye|2027-07-10|london",
-   "isNew": false
-  },
-  {
    "artist": "Harry Styles",
    "date": "2027-07-10T19:00:00",
    "noTime": false,
@@ -6246,24 +6174,6 @@
     }
    ],
    "key": "harry styles|2027-07-10|berlin",
-   "isNew": false
-  },
-  {
-   "artist": "RAYE",
-   "date": "2027-07-11T13:00:00",
-   "noTime": false,
-   "venue": "Hyde Park",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.507432,
-   "lng": -0.165708,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/amex-presents-bst-hyde-park-raye-london-11-07-2027/event/37006557CC3DC9B2"
-    }
-   ],
-   "key": "raye|2027-07-11|london",
    "isNew": false
   },
   {
