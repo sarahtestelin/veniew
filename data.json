@@ -1,10 +1,10 @@
 {
- "at": 1798203616599,
- "spotifyAt": 1797679561184,
+ "at": 1798287754335,
+ "spotifyAt": 1798287658267,
  "artists": [
   {
    "name": "The Neighbourhood",
-   "score": 234
+   "score": 236
   },
   {
    "name": "Artemas",
@@ -20,23 +20,23 @@
   },
   {
    "name": "Henry Morris",
-   "score": 78
+   "score": 79
   },
   {
    "name": "Lady Gaga",
-   "score": 76
+   "score": 77
   },
   {
    "name": "Lana Del Rey",
-   "score": 71
-  },
-  {
-   "name": "PLVTINUM",
-   "score": 67
+   "score": 72
   },
   {
    "name": "Chase Atlantic",
-   "score": 66
+   "score": 69
+  },
+  {
+   "name": "PLVTINUM",
+   "score": 68
   },
   {
    "name": "Catch Your Breath",
@@ -48,50 +48,46 @@
   },
   {
    "name": "Rihanna",
-   "score": 56
+   "score": 58
   },
   {
    "name": "The Weeknd",
+   "score": 55
+  },
+  {
+   "name": "Ella Boh",
+   "score": 55
+  },
+  {
+   "name": "Tame Impala",
    "score": 54
   },
   {
    "name": "Chris Grey",
-   "score": 53
+   "score": 52
   },
   {
-   "name": "Ella Boh",
-   "score": 52
+   "name": "d4vd",
+   "score": 50
   },
   {
    "name": "Britney Spears",
    "score": 49
   },
   {
-   "name": "Pierce The Veil",
-   "score": 49
+   "name": "Jutes",
+   "score": 47
   },
   {
    "name": "Presley Regier",
    "score": 47
   },
   {
-   "name": "Dutch Melrose",
-   "score": 47
-  },
-  {
-   "name": "Tame Impala",
-   "score": 46
-  },
-  {
-   "name": "Linkin Park",
-   "score": 45
-  },
-  {
    "name": "Ari Abdul",
    "score": 44
   },
   {
-   "name": "Jutes",
+   "name": "Linkin Park",
    "score": 44
   },
   {
@@ -99,19 +95,35 @@
    "score": 43
   },
   {
+   "name": "Hamza",
+   "score": 43
+  },
+  {
    "name": "Justin Bieber",
-   "score": 40
+   "score": 39
+  },
+  {
+   "name": "Damso",
+   "score": 38
+  },
+  {
+   "name": "Pierce The Veil",
+   "score": 37
   },
   {
    "name": "Kanye West",
    "score": 37
   },
   {
-   "name": "London Grammar",
+   "name": "Dutch Melrose",
+   "score": 37
+  },
+  {
+   "name": "Tate McRae",
    "score": 35
   },
   {
-   "name": "d4vd",
+   "name": "London Grammar",
    "score": 35
   },
   {
@@ -119,59 +131,43 @@
    "score": 34
   },
   {
-   "name": "Hamza",
-   "score": 33
-  },
-  {
    "name": "David Guetta",
    "score": 33
   },
   {
    "name": "Katy Perry",
-   "score": 33
+   "score": 32
   },
   {
    "name": "Hozier",
-   "score": 33
+   "score": 32
+  },
+  {
+   "name": "Shawn Mendes",
+   "score": 28
   },
   {
    "name": "Mr.Kitty",
-   "score": 29
+   "score": 28
   },
   {
-   "name": "Damso",
-   "score": 28
+   "name": "Panic! At The Disco",
+   "score": 27
   },
   {
    "name": "Allegra Jordyn",
    "score": 27
   },
   {
-   "name": "Panic! At The Disco",
-   "score": 26
-  },
-  {
    "name": "Fall Out Boy",
    "score": 26
   },
   {
-   "name": "Kesha",
+   "name": "Asal",
    "score": 26
   },
   {
-   "name": "Lisp",
-   "score": 25
-  },
-  {
    "name": "Haiden Henderson",
-   "score": 25
-  },
-  {
-   "name": "Asal",
-   "score": 25
-  },
-  {
-   "name": "Tate McRae",
    "score": 25
   },
   {
@@ -179,7 +175,15 @@
    "score": 24
   },
   {
+   "name": "Kesha",
+   "score": 24
+  },
+  {
    "name": "Maroon 5",
+   "score": 23
+  },
+  {
+   "name": "Pitbull",
    "score": 23
   },
   {
@@ -191,10 +195,6 @@
    "score": 23
   },
   {
-   "name": "Pitbull",
-   "score": 22
-  },
-  {
    "name": "GIMS",
    "score": 22
   },
@@ -203,11 +203,11 @@
    "score": 22
   },
   {
-   "name": "Beach Weather",
+   "name": "Ally Nicholas",
    "score": 21
   },
   {
-   "name": "Ally Nicholas",
+   "name": "Beach Weather",
    "score": 21
   },
   {
@@ -219,7 +219,7 @@
    "score": 20
   },
   {
-   "name": "Nekfeu",
+   "name": "Fauve",
    "score": 19
   },
   {
@@ -227,20 +227,24 @@
    "score": 19
   },
   {
-   "name": "Fauve",
+   "name": "Nekfeu",
    "score": 19
   },
   {
    "name": "sombr",
-   "score": 19
+   "score": 18
   },
   {
    "name": "Bruno Mars",
-   "score": 19
+   "score": 18
   },
   {
    "name": "Calvin Harris",
    "score": 18
+  },
+  {
+   "name": "Thomas LaRosa",
+   "score": 17
   },
   {
    "name": "Olly Alexander (Years & Years)",
@@ -263,11 +267,19 @@
    "score": 16
   },
   {
-   "name": "Xenia",
-   "score": 16
+   "name": "Lisp",
+   "score": 15
+  },
+  {
+   "name": "Sleep Token",
+   "score": 15
   },
   {
    "name": "Kae",
+   "score": 15
+  },
+  {
+   "name": "Xenia",
    "score": 15
   },
   {
@@ -275,11 +287,15 @@
    "score": 15
   },
   {
-   "name": "Charli xcx",
-   "score": 15
+   "name": "akiaura",
+   "score": 14
   },
   {
-   "name": "akiaura",
+   "name": "Charli xcx",
+   "score": 14
+  },
+  {
+   "name": "Flo Rida",
    "score": 14
   },
   {
@@ -287,19 +303,15 @@
    "score": 14
   },
   {
-   "name": "Three Days Grace",
+   "name": "Ex Habit",
    "score": 14
   },
   {
-   "name": "Ex Habit",
+   "name": "Three Days Grace",
    "score": 13
   },
   {
-   "name": "Shawn Mendes",
-   "score": 13
-  },
-  {
-   "name": "Flo Rida",
+   "name": "The Killers",
    "score": 13
   },
   {
@@ -315,23 +327,15 @@
    "score": 13
   },
   {
-   "name": "The Killers",
-   "score": 13
-  },
-  {
-   "name": "Colorblind",
-   "score": 12
-  },
-  {
-   "name": "Golden Cats",
-   "score": 12
-  },
-  {
    "name": "noise dept.",
    "score": 12
   },
   {
    "name": "Awaken I Am",
+   "score": 12
+  },
+  {
+   "name": "Sia",
    "score": 12
   },
   {
@@ -351,7 +355,15 @@
    "score": 12
   },
   {
-   "name": "Night Tapes",
+   "name": "Golden Cats",
+   "score": 12
+  },
+  {
+   "name": "Balu Brigada",
+   "score": 12
+  },
+  {
+   "name": "Colorblind",
    "score": 11
   },
   {
@@ -372,10 +384,6 @@
   },
   {
    "name": "Madison Beer",
-   "score": 11
-  },
-  {
-   "name": "Sia",
    "score": 11
   },
   {
@@ -447,10 +455,6 @@
    "score": 9
   },
   {
-   "name": "Tove Lo",
-   "score": 9
-  },
-  {
    "name": "The 1975",
    "score": 9
   },
@@ -461,10 +465,6 @@
   {
    "name": "One Direction",
    "score": 9
-  },
-  {
-   "name": "Jesse®",
-   "score": 8
   },
   {
    "name": "Avenged Sevenfold",
@@ -492,6 +492,10 @@
   },
   {
    "name": "G-Eazy",
+   "score": 8
+  },
+  {
+   "name": "Tove Lo",
    "score": 8
   },
   {
@@ -523,6 +527,10 @@
    "score": 8
   },
   {
+   "name": "Jesse®",
+   "score": 8
+  },
+  {
    "name": "Spiritbox",
    "score": 7
   },
@@ -531,15 +539,7 @@
    "score": 7
   },
   {
-   "name": "Thomas LaRosa",
-   "score": 7
-  },
-  {
    "name": "Josman",
-   "score": 7
-  },
-  {
-   "name": "Two Door Cinema Club",
    "score": 7
   },
   {
@@ -675,7 +675,15 @@
    "score": 6
   },
   {
+   "name": "Two Door Cinema Club",
+   "score": 6
+  },
+  {
    "name": "Superbus",
+   "score": 6
+  },
+  {
+   "name": "Imogen Heap",
    "score": 6
   },
   {
@@ -688,6 +696,10 @@
   },
   {
    "name": "Cigarettes After Sex",
+   "score": 6
+  },
+  {
+   "name": "Phoenix",
    "score": 6
   },
   {
@@ -739,10 +751,6 @@
    "score": 6
   },
   {
-   "name": "Curbi",
-   "score": 6
-  },
-  {
    "name": "Deftones",
    "score": 6
   },
@@ -752,6 +760,10 @@
   },
   {
    "name": "The Black Ghosts",
+   "score": 5
+  },
+  {
+   "name": "will.i.am",
    "score": 5
   },
   {
@@ -811,19 +823,11 @@
    "score": 5
   },
   {
-   "name": "Imogen Heap",
-   "score": 5
-  },
-  {
    "name": "KXLLSWXTCH",
    "score": 5
   },
   {
    "name": "Wisp",
-   "score": 5
-  },
-  {
-   "name": "Phoenix",
    "score": 5
   },
   {
@@ -923,11 +927,11 @@
    "score": 5
   },
   {
-   "name": "Zedd",
+   "name": "Eyedress",
    "score": 5
   },
   {
-   "name": "Eyedress",
+   "name": "Curbi",
    "score": 5
   },
   {
@@ -947,6 +951,10 @@
    "score": 5
   },
   {
+   "name": "Night Tapes",
+   "score": 5
+  },
+  {
    "name": "花園羽香里 (CV.本渡 楓)",
    "score": 5
   },
@@ -963,15 +971,15 @@
    "score": 5
   },
   {
-   "name": "Sleep Token",
-   "score": 5
-  },
-  {
    "name": "Swing",
    "score": 4
   },
   {
    "name": "Icona Pop",
+   "score": 4
+  },
+  {
+   "name": "Colby O'Donis",
    "score": 4
   },
   {
@@ -1159,10 +1167,6 @@
    "score": 4
   },
   {
-   "name": "will.i.am",
-   "score": 4
-  },
-  {
    "name": "Daft Punk",
    "score": 4
   },
@@ -1192,6 +1196,10 @@
   },
   {
    "name": "SZA",
+   "score": 4
+  },
+  {
+   "name": "Zedd",
    "score": 4
   },
   {
@@ -1339,10 +1347,6 @@
    "score": 3
   },
   {
-   "name": "Colby O'Donis",
-   "score": 3
-  },
-  {
    "name": "Lolo Zouaï",
    "score": 3
   },
@@ -1423,6 +1427,10 @@
    "score": 3
   },
   {
+   "name": "Cage The Elephant",
+   "score": 3
+  },
+  {
    "name": "Jay Rock",
    "score": 3
   },
@@ -1491,6 +1499,10 @@
    "score": 3
   },
   {
+   "name": "Adam Lambert",
+   "score": 3
+  },
+  {
    "name": "Alex Lustig",
    "score": 3
   },
@@ -1500,10 +1512,6 @@
   },
   {
    "name": "Emma Louise",
-   "score": 3
-  },
-  {
-   "name": "southstar",
    "score": 3
   },
   {
@@ -1592,14 +1600,6 @@
   },
   {
    "name": "Bastille",
-   "score": 3
-  },
-  {
-   "name": "Olly Murs",
-   "score": 3
-  },
-  {
-   "name": "Wyclef Jean",
    "score": 3
   }
  ],
@@ -2073,6 +2073,24 @@
    "isNew": false
   },
   {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-15T20:00:00",
+   "noTime": false,
+   "venue": "AFAS Live Loge",
+   "city": "Amsterdam",
+   "cc": "NL",
+   "lat": 52.31236,
+   "lng": 4.94415,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.nl/event/cage-the-elephant-%7C-premium-seats-tickets/1414005074?language=en-us"
+    }
+   ],
+   "key": "cage the elephant|2027-02-15|amsterdam",
+   "isNew": true
+  },
+  {
    "artist": "Charli xcx",
    "date": "2027-02-17T18:00:00",
    "noTime": false,
@@ -2199,6 +2217,24 @@
    "isNew": false
   },
   {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-22T19:00:00",
+   "noTime": false,
+   "venue": "Depot Cardiff",
+   "city": "Cardiff",
+   "cc": "GB",
+   "lat": 51.46939361,
+   "lng": -3.17688627,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-cardiff-22-02-2027/event/3600652788BE2090"
+    }
+   ],
+   "key": "cage the elephant|2027-02-22|cardiff",
+   "isNew": true
+  },
+  {
    "artist": "Charli xcx",
    "date": "2027-02-22T20:00:00",
    "noTime": false,
@@ -2251,6 +2287,24 @@
    ],
    "key": "haiden henderson|2027-02-23|london",
    "isNew": false
+  },
+  {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-23T19:00:00",
+   "noTime": false,
+   "venue": "O2 Academy Leeds",
+   "city": "Leeds",
+   "cc": "GB",
+   "lat": 53.802291,
+   "lng": -1.547287,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-leeds-23-02-2027/event/3E006522E4E16BE1"
+    }
+   ],
+   "key": "cage the elephant|2027-02-23|leeds",
+   "isNew": true
   },
   {
    "artist": "Kenshi Yonezu",
@@ -2307,6 +2361,24 @@
    "isNew": false
   },
   {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-25T19:00:00",
+   "noTime": false,
+   "venue": "O2 Academy Glasgow",
+   "city": "Glasgow",
+   "cc": "GB",
+   "lat": 55.8504496,
+   "lng": -4.2587809,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-glasgow-25-02-2027/event/3E006521AA13394A"
+    }
+   ],
+   "key": "cage the elephant|2027-02-25|glasgow",
+   "isNew": true
+  },
+  {
    "artist": "Bullet For My Valentine",
    "date": "2027-02-25T19:00:00",
    "noTime": false,
@@ -2341,6 +2413,24 @@
    ],
    "key": "bullet for my valentine|2027-02-26|london",
    "isNew": false
+  },
+  {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-26T19:00:00",
+   "noTime": false,
+   "venue": "O2 Academy Birmingham",
+   "city": "Birmingham",
+   "cc": "GB",
+   "lat": 52.473277,
+   "lng": -1.900215,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-birmingham-26-02-2027/event/3E006521A47D34DB"
+    }
+   ],
+   "key": "cage the elephant|2027-02-26|birmingham",
+   "isNew": true
   },
   {
    "artist": "Bullet For My Valentine",
@@ -2379,6 +2469,24 @@
    "isNew": false
   },
   {
+   "artist": "Cage The Elephant",
+   "date": "2027-02-28T19:00:00",
+   "noTime": false,
+   "venue": "O2 Victoria Warehouse Manchester",
+   "city": "Manchester",
+   "cc": "GB",
+   "lat": 53.4643707,
+   "lng": -2.2853054,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-manchester-28-02-2027/event/3E00652484571491"
+    }
+   ],
+   "key": "cage the elephant|2027-02-28|manchester",
+   "isNew": true
+  },
+  {
    "artist": "Kenshi Yonezu",
    "date": "2027-02-28T20:00:00",
    "noTime": false,
@@ -2395,6 +2503,24 @@
    ],
    "key": "kenshi yonezu|2027-02-28|amsterdam",
    "isNew": false
+  },
+  {
+   "artist": "Cage The Elephant",
+   "date": "2027-03-01T18:30:00",
+   "noTime": false,
+   "venue": "Alexandra Palace",
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.594595,
+   "lng": -0.130275,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.co.uk/cage-the-elephant-london-01-03-2027/event/1F00652787E0116B"
+    }
+   ],
+   "key": "cage the elephant|2027-03-01|london",
+   "isNew": true
   },
   {
    "artist": "bôa",
@@ -3917,24 +4043,6 @@
    "isNew": false
   },
   {
-   "artist": "Olly Murs",
-   "date": "2027-05-14T18:00:00",
-   "noTime": false,
-   "venue": "Higginson Park",
-   "city": "Buckinghamshire",
-   "cc": "GB",
-   "lat": 55.860187,
-   "lng": -4.254323,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.universe.com/events/pub-in-the-park-2027-festival-ticket-weekend-tickets-PSFTRZ?ref=ticketmaster"
-    }
-   ],
-   "key": "olly murs|2027-05-14|buckinghamshire",
-   "isNew": false
-  },
-  {
    "artist": "Chase Atlantic",
    "date": "2027-05-14T19:30:00",
    "noTime": false,
@@ -4022,24 +4130,6 @@
     }
    ],
    "key": "charlotte cardin|2027-05-14|munich",
-   "isNew": false
-  },
-  {
-   "artist": "Olly Murs",
-   "date": "2027-05-15T18:00:00",
-   "noTime": false,
-   "venue": "Higginson Park",
-   "city": "Buckinghamshire",
-   "cc": "GB",
-   "lat": 55.860187,
-   "lng": -4.254323,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.universe.com/events/pub-in-the-park-2027-olly-murs-saturday-evening-session-tickets-HTFDXL?ref=ticketmaster"
-    }
-   ],
-   "key": "olly murs|2027-05-15|buckinghamshire",
    "isNew": false
   },
   {
@@ -5249,24 +5339,6 @@
    "isNew": false
   },
   {
-   "artist": "Olly Murs",
-   "date": "2027-06-16T17:00:00",
-   "noTime": false,
-   "venue": "Hampton Court",
-   "city": "London",
-   "cc": "GB",
-   "lat": 51.403813,
-   "lng": -0.33767,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/hampton-court-palace-festival-presents-olly-london-16-06-2027/event/1F0065749E606A0D"
-    }
-   ],
-   "key": "olly murs|2027-06-16|london",
-   "isNew": false
-  },
-  {
    "artist": "5 Seconds of Summer",
    "date": "2027-06-17T00:00:00",
    "noTime": true,
@@ -5354,24 +5426,6 @@
     }
    ],
    "key": "bastille|2027-06-18|landgraaf",
-   "isNew": false
-  },
-  {
-   "artist": "Olly Murs",
-   "date": "2027-06-19T15:35:00",
-   "noTime": false,
-   "venue": "Haydock Park Racecourse",
-   "city": "Newton-Le-Willows",
-   "cc": "GB",
-   "lat": 53.480911,
-   "lng": -2.627185,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/olly-murs-racing-county-enclosure-newtonlewillows-19-06-2027/event/1F0065399ECD3686"
-    }
-   ],
-   "key": "olly murs|2027-06-19|newton le willows",
    "isNew": false
   },
   {
@@ -5627,24 +5681,6 @@
    "isNew": false
   },
   {
-   "artist": "Olly Murs",
-   "date": "2027-06-25T14:30:00",
-   "noTime": false,
-   "venue": "Newmarket Racecourses",
-   "city": "Newmarket",
-   "cc": "GB",
-   "lat": 52.230857,
-   "lng": 0.382232,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/olly-murs-live-after-racing-newmarket-25-06-2027/event/37006537EB587469"
-    }
-   ],
-   "key": "olly murs|2027-06-25|newmarket",
-   "isNew": false
-  },
-  {
    "artist": "sombr",
    "date": "2027-06-25T18:30:00",
    "noTime": false,
@@ -5861,24 +5897,6 @@
    "isNew": false
   },
   {
-   "artist": "Olly Murs",
-   "date": "2027-07-02T18:00:00",
-   "noTime": false,
-   "venue": "Custom House Square Belfast",
-   "city": "Belfast",
-   "cc": "GB",
-   "lat": 54.60185975,
-   "lng": -5.923208,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.ie/olly-murs-belfast-02-07-2027/event/3800656D7CF60E4E"
-    }
-   ],
-   "key": "olly murs|2027-07-02|belfast",
-   "isNew": false
-  },
-  {
    "artist": "Harry Styles",
    "date": "2027-07-02T19:00:00",
    "noTime": false,
@@ -6077,24 +6095,6 @@
    "isNew": false
   },
   {
-   "artist": "Olly Murs",
-   "date": "2027-07-08T18:00:00",
-   "noTime": false,
-   "venue": "Tynemouth Priory and Castle",
-   "city": "Tynemouth",
-   "cc": "GB",
-   "lat": 55.017666,
-   "lng": -1.419741,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/mouth-of-the-tyne-festival-presents-tynemouth-08-07-2027/event/35006539BD349796"
-    }
-   ],
-   "key": "olly murs|2027-07-08|tynemouth",
-   "isNew": false
-  },
-  {
    "artist": "Harry Styles",
    "date": "2027-07-09T19:00:00",
    "noTime": false,
@@ -6236,24 +6236,6 @@
     }
    ],
    "key": "bruno mars|2027-07-14|munich",
-   "isNew": false
-  },
-  {
-   "artist": "Olly Murs",
-   "date": "2027-07-16T18:45:00",
-   "noTime": false,
-   "venue": "Edinburgh Castle Esplanade",
-   "city": "Edinburgh",
-   "cc": "GB",
-   "lat": 55.94897,
-   "lng": -3.201479,
-   "links": [
-    {
-     "src": "Ticketmaster",
-     "url": "https://www.ticketmaster.co.uk/olly-murs-edinburgh-16-07-2027/event/3600655AFD1ED062"
-    }
-   ],
-   "key": "olly murs|2027-07-16|edinburgh",
    "isNew": false
   },
   {
