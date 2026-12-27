@@ -1,5 +1,5 @@
 {
- "at": 1798287754335,
+ "at": 1798375005916,
  "spotifyAt": 1798287658267,
  "artists": [
   {
@@ -2088,7 +2088,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-15|amsterdam",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Charli xcx",
@@ -2232,7 +2232,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-22|cardiff",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Charli xcx",
@@ -2304,7 +2304,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-23|leeds",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Kenshi Yonezu",
@@ -2376,7 +2376,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-25|glasgow",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Bullet For My Valentine",
@@ -2430,7 +2430,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-26|birmingham",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Bullet For My Valentine",
@@ -2484,7 +2484,7 @@
     }
    ],
    "key": "cage the elephant|2027-02-28|manchester",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Kenshi Yonezu",
@@ -2520,7 +2520,7 @@
     }
    ],
    "key": "cage the elephant|2027-03-01|london",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "bôa",
