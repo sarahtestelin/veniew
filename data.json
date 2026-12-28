@@ -1,5 +1,5 @@
 {
- "at": 1798375005916,
+ "at": 1798471851436,
  "spotifyAt": 1798287658267,
  "artists": [
   {
@@ -2706,6 +2706,24 @@
    "artist": "Nessa Barrett",
    "date": "2027-03-12T00:00:00",
    "noTime": true,
+   "venue": "L'olympia",
+   "city": "Paris",
+   "cc": "FR",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/manifestation/nessa-barrett-billet/idmanif/673692"
+    }
+   ],
+   "key": "nessa barrett|2027-03-12|paris",
+   "isNew": true
+  },
+  {
+   "artist": "Nessa Barrett",
+   "date": "2027-03-12T00:00:00",
+   "noTime": true,
    "venue": "",
    "city": "",
    "cc": "FR",
@@ -2713,12 +2731,12 @@
    "lng": null,
    "links": [
     {
-     "src": "Ticketmaster.fr",
-     "url": "https://www.ticketmaster.fr/fr/artiste/nessa-barrett/idartiste/43839"
-    },
-    {
      "src": "Live Nation",
      "url": "https://www.livenation.fr/event/nessa-barrett-the-tough-love-tour-paris-tickets-edp1697920"
+    },
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/artiste/nessa-barrett/idartiste/43839"
     }
    ],
    "key": "nessa barrett|2027-03-12|",
@@ -5213,6 +5231,24 @@
    "isNew": false
   },
   {
+   "artist": "Linkin Park",
+   "date": "2027-06-11T00:00:00",
+   "noTime": true,
+   "venue": "",
+   "city": "",
+   "cc": "FR",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=linkin+park"
+    }
+   ],
+   "key": "linkin park|2027-06-11|",
+   "isNew": true
+  },
+  {
    "artist": "Nickelback",
    "date": "2027-06-11T18:30:00",
    "noTime": false,
@@ -5717,6 +5753,24 @@
    "isNew": false
   },
   {
+   "artist": "David Guetta",
+   "date": "2027-06-26T00:00:00",
+   "noTime": false,
+   "venue": "Festivalpark Werchter",
+   "city": "Rotselaar",
+   "cc": "BE",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster",
+     "url": "https://www.ticketmaster.be/event/werchter-boutique-2027-tickets/129853619?utm_medium=affiliate&utm_source=5128861-Google%20Events&source=ea"
+    }
+   ],
+   "key": "david guetta|2027-06-26|rotselaar",
+   "isNew": true
+  },
+  {
    "artist": "Muse",
    "date": "2027-06-26T13:00:00",
    "noTime": false,
@@ -6057,6 +6111,24 @@
    ],
    "key": "5 seconds of summer|2027-07-04|mainz am rhein",
    "isNew": false
+  },
+  {
+   "artist": "The Neighbourhood",
+   "date": "2027-07-05T00:00:00",
+   "noTime": true,
+   "venue": "",
+   "city": "",
+   "cc": "FR",
+   "lat": null,
+   "lng": null,
+   "links": [
+    {
+     "src": "Ticketmaster.fr",
+     "url": "https://www.ticketmaster.fr/fr/artiste/the-neighbourhood/idartiste/27612"
+    }
+   ],
+   "key": "the neighbourhood|2027-07-05|",
+   "isNew": true
   },
   {
    "artist": "Bruno Mars",
@@ -6943,8 +7015,24 @@
  ],
  "serp": {
   "v": 3,
-  "at": 1797862068619,
+  "at": 1798471851418,
   "events": [
+   {
+    "artist": "The Neighbourhood",
+    "date": "2027-07-05T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/the-neighbourhood/idartiste/27612"
+     }
+    ]
+   },
    {
     "artist": "Nessa Barrett",
     "date": "2027-03-09T19:00:00",
@@ -6965,19 +7053,15 @@
     "artist": "Nessa Barrett",
     "date": "2027-03-12T00:00:00",
     "noTime": true,
-    "venue": "",
-    "city": "",
+    "venue": "L'olympia",
+    "city": "Paris",
     "cc": "FR",
-    "lat": null,
-    "lng": null,
+    "lat": 48.8566,
+    "lng": 2.3522,
     "links": [
      {
       "src": "Ticketmaster.fr",
-      "url": "https://www.ticketmaster.fr/fr/artiste/nessa-barrett/idartiste/43839"
-     },
-     {
-      "src": "Live Nation",
-      "url": "https://www.livenation.fr/event/nessa-barrett-the-tough-love-tour-paris-tickets-edp1697920"
+      "url": "https://www.ticketmaster.fr/fr/manifestation/nessa-barrett-billet/idmanif/673692"
      }
     ]
    },
@@ -6994,6 +7078,26 @@
      {
       "src": "Live Nation",
       "url": "https://www.livenation.fr/event/nessa-barrett-the-tough-love-tour-paris-tickets-edp1697920"
+     },
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/nessa-barrett/idartiste/43839"
+     }
+    ]
+   },
+   {
+    "artist": "Nessa Barrett",
+    "date": "2027-03-12T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/nessa-barrett/idartiste/43839"
      }
     ]
    },
@@ -7025,7 +7129,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/lady-gaga-concerts-2025?srsltid=AY6E962HbjOA4Zs2hYvoAizuf3UmyRZfXpPwUKpREXYj0iU45kuSRXqq"
+      "url": "https://www.fnacspectacles.com/magazine/concerts/lady-gaga-concerts-2025?srsltid=AY6E9614gDWH-lPrdv3pd_HX8uMGZ-zvPsyIxxr9aFM7F4yhS0sco5f1"
+     }
+    ]
+   },
+   {
+    "artist": "Lana Del Rey",
+    "date": "2020-02-23T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/lana-del-rey/idartiste/192"
      }
     ]
    },
@@ -7066,6 +7186,22 @@
     ]
    },
    {
+    "artist": "Isabel LaRosa",
+    "date": "2025-11-28T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/isabel-larosa/idartiste/48133"
+     }
+    ]
+   },
+   {
     "artist": "The Weeknd",
     "date": "2026-07-21T00:00:00",
     "noTime": true,
@@ -7077,7 +7213,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E960zQ-RLatrIjHs1rkbhKun9F4m1LAv-IE_q5aRd2y0OH7QK6IaS"
+      "url": "https://www.fnacspectacles.com/magazine/concerts/the-weeknd-tournee-2026?srsltid=AY6E962g-wteyuJ-QSEytz-h0Viw-E1cfVhvc1sQ34QijXv81Q8hDr5K"
+     }
+    ]
+   },
+   {
+    "artist": "Linkin Park",
+    "date": "2027-06-11T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/resultat?ipSearch=linkin+park"
      }
     ]
    },
@@ -7093,7 +7245,23 @@
     "links": [
      {
       "src": "Fnac Spectacles",
-      "url": "https://www.fnacspectacles.com/artist/arctic-monkeys/?srsltid=AY6E961U5Bm44rRabN2nTh0zJj2g6zZYassTxtRTLvOPmWXg7nUoHKnK"
+      "url": "https://www.fnacspectacles.com/artist/arctic-monkeys/?srsltid=AY6E963MFLpy1M23XGDm1ssCUeFDO7NS3Ua2UM7Ng5vIQSuKh2YYd3RU"
+     }
+    ]
+   },
+   {
+    "artist": "Hamza",
+    "date": "2018-10-11T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/hamza/idartiste/13596"
      }
     ]
    },
@@ -7126,6 +7294,22 @@
      {
       "src": "Ticketmaster.fr",
       "url": "https://www.ticketmaster.fr/fr/artiste/kanye-west/idartiste/1293"
+     }
+    ]
+   },
+   {
+    "artist": "Tate McRae",
+    "date": "2025-05-27T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/tate-mcrae/idartiste/34404"
      }
     ]
    },
@@ -7195,6 +7379,22 @@
    },
    {
     "artist": "David Guetta",
+    "date": "2027-06-26T00:00:00",
+    "noTime": false,
+    "venue": "Festivalpark Werchter",
+    "city": "Rotselaar",
+    "cc": "BE",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster",
+      "url": "https://www.ticketmaster.be/event/werchter-boutique-2027-tickets/129853619?utm_medium=affiliate&utm_source=5128861-Google%20Events&source=ea"
+     }
+    ]
+   },
+   {
+    "artist": "David Guetta",
     "date": "2027-07-02T00:00:00",
     "noTime": true,
     "venue": "",
@@ -7238,6 +7438,22 @@
      {
       "src": "See Tickets",
       "url": "https://www.seetickets.com/fr/tg/tour/hozier/31233"
+     }
+    ]
+   },
+   {
+    "artist": "Shawn Mendes",
+    "date": "2022-05-07T00:00:00",
+    "noTime": true,
+    "venue": "",
+    "city": "",
+    "cc": "FR",
+    "lat": null,
+    "lng": null,
+    "links": [
+     {
+      "src": "Ticketmaster.fr",
+      "url": "https://www.ticketmaster.fr/fr/artiste/shawn-mendes/idartiste/342"
      }
     ]
    }
