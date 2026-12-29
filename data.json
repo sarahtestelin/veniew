@@ -1,5 +1,5 @@
 {
- "at": 1798471851436,
+ "at": 1798554585003,
  "spotifyAt": 1798287658267,
  "artists": [
   {
@@ -2718,7 +2718,7 @@
     }
    ],
    "key": "nessa barrett|2027-03-12|paris",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Nessa Barrett",
@@ -5246,7 +5246,7 @@
     }
    ],
    "key": "linkin park|2027-06-11|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Nickelback",
@@ -5768,7 +5768,7 @@
     }
    ],
    "key": "david guetta|2027-06-26|rotselaar",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Muse",
@@ -6128,7 +6128,7 @@
     }
    ],
    "key": "the neighbourhood|2027-07-05|",
-   "isNew": true
+   "isNew": false
   },
   {
    "artist": "Bruno Mars",
